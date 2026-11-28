@@ -14368,7 +14368,13 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": false,
-     "oe": 23
+     "oe": 23,
+     "res": true,
+     "n": 2,
+     "v": {
+      "c": "",
+      "h": "LEANDRO JOSE ABRAHAO"
+     }
     },
     {
      "id": 14925,
