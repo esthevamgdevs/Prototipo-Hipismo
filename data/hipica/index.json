@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-11-28T20:51:48.790Z",
+ "atualizadoEm": "2026-11-28T21:11:36.323Z",
  "torneios": [
   {
    "id": 3404,
@@ -14386,8 +14386,14 @@
      "hora": "17:30",
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
-     "linkResultado": false,
-     "oe": 6
+     "linkResultado": true,
+     "res": true,
+     "v": {
+      "c": "",
+      "h": "NATHANA MARTINS BEDRAN CALIL"
+     },
+     "oe": 6,
+     "n": 3
     },
     {
      "id": 14914,
