@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-11-28T19:01:42.248Z",
+ "atualizadoEm": "2026-11-28T19:43:08.912Z",
  "torneios": [
   {
    "id": 3404,
@@ -14351,11 +14351,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "",
-      "h": "GIULIA FERREIRA CONTE"
+      "c": "Sofia Nogueira G.",
+      "h": "KAIANA DO ADONAI (IA)"
      },
      "oe": 33,
-     "n": 33
+     "n": 32
     },
     {
      "id": 14924,
@@ -14408,6 +14408,19 @@
      "gp": false,
      "linkResultado": false,
      "oe": 16
+    },
+    {
+     "id": 14916,
+     "numero": "23",
+     "nome": "1,25M (FINAL)",
+     "desc": "1,25M (FINAL) - 1,25M - AM/JC/M/MR",
+     "altura": 1.25,
+     "dia": "2026-11-29",
+     "hora": "11:00",
+     "pista": "AREIA - Eduardo de Moraes Dantas",
+     "gp": false,
+     "linkResultado": false,
+     "oe": 27
     },
     {
      "id": 14917,
