@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-11-28T20:12:49.035Z",
+ "atualizadoEm": "2026-11-28T20:51:48.790Z",
  "torneios": [
   {
    "id": 3404,
@@ -14367,14 +14367,14 @@
      "hora": "17:30",
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
-     "linkResultado": false,
-     "oe": 23,
+     "linkResultado": true,
      "res": true,
-     "n": 7,
      "v": {
-      "c": "",
-      "h": "ANA CLARA RIZATTO DIAS DE CASTRO UCHOAS"
-     }
+      "c": "FELIPE JUARES DE LIMA",
+      "h": "EL MILAGRO IMPÉRIO EGÍPCIO"
+     },
+     "oe": 23,
+     "n": 11
     },
     {
      "id": 14925,
