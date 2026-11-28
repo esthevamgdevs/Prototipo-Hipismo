@@ -14349,7 +14349,13 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": false,
-     "oe": 33
+     "oe": 33,
+     "res": true,
+     "n": 1,
+     "v": {
+      "c": "",
+      "h": "KADU GALTER ABICAIR"
+     }
     },
     {
      "id": 14924,
