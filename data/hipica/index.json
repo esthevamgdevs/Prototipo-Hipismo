@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-11-29T12:11:19.641Z",
+ "atualizadoEm": "2026-11-29T12:41:13.620Z",
  "torneios": [
   {
    "id": 3404,
@@ -14405,14 +14405,14 @@
      "hora": "08:30",
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
-     "linkResultado": false,
-     "oe": 25,
+     "linkResultado": true,
      "res": true,
-     "n": 25,
      "v": {
       "c": "Maria Eduarda Z. P.",
       "h": "HARRY POTTER LJR (IA)"
-     }
+     },
+     "oe": 25,
+     "n": 25
     },
     {
      "id": 14923,
@@ -14424,14 +14424,14 @@
      "hora": "08:30",
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
-     "linkResultado": false,
-     "oe": 16,
+     "linkResultado": true,
      "res": true,
-     "n": 3,
      "v": {
       "c": "",
-      "h": "BEATRIZ DE LEMOS MORAES"
-     }
+      "h": "GYOVANNA AYROSA"
+     },
+     "oe": 16,
+     "n": 8
     },
     {
      "id": 14916,
