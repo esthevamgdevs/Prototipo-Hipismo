@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-11-29T19:21:15.974Z",
+ "atualizadoEm": "2026-11-29T19:40:43.529Z",
  "torneios": [
   {
    "id": 3404,
@@ -14629,11 +14629,11 @@
      "linkResultado": false,
      "res": true,
      "v": {
-      "c": "",
-      "h": "FELIPE OLIVEIRA DALLA VECCHIA"
+      "c": "Felipe Oliveira D. V.",
+      "h": "CAVALIER"
      },
      "oe": 94,
-     "n": 1
+     "n": 89
     }
    ],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3502"
