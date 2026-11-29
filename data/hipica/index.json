@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-11-29T17:40:52.671Z",
+ "atualizadoEm": "2026-11-29T19:21:15.974Z",
  "torneios": [
   {
    "id": 3404,
@@ -14719,7 +14719,7 @@
      "id": null,
      "numero": "05",
      "nome": "CN 05 ANOS",
-     "desc": "CN 05 ANOS - HC 06 ANOS - 1,15M - CN5/HC 06 ANOS",
+     "desc": "CN 05 ANOS - HC 06 ANOS - 1,15M - CN5/HC 06 ANOS/HC 07 ANOS/HC 08 ANOS",
      "altura": 1.15,
      "dia": "2026-12-03",
      "hora": "12:00",
@@ -14863,7 +14863,7 @@
      "id": null,
      "numero": "12",
      "nome": "CN 05 ANOS",
-     "desc": "CN 05 ANOS - HC 06 ANOS - 1,15M - CN5/HC 06 ANOS",
+     "desc": "CN 05 ANOS - HC 06 ANOS - 1,15M - CN5/HC 06 ANOS/HC 07 ANOS/HC 08 ANOS",
      "altura": 1.15,
      "dia": "2026-12-04",
      "hora": "12:00",
