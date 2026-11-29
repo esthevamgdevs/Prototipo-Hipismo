@@ -14406,7 +14406,13 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": false,
-     "oe": 25
+     "oe": 25,
+     "res": true,
+     "n": 25,
+     "v": {
+      "c": "Maria Eduarda Z. P.",
+      "h": "HARRY POTTER LJR (IA)"
+     }
     },
     {
      "id": 14923,
