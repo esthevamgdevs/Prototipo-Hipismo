@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-11-29T12:41:13.620Z",
+ "atualizadoEm": "2026-11-29T14:02:09.146Z",
  "torneios": [
   {
    "id": 3404,
@@ -14443,7 +14443,7 @@
      "hora": "11:00",
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
-     "linkResultado": false,
+     "linkResultado": true,
      "oe": 27
     },
     {
