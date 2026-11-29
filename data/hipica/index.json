@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-11-29T17:11:16.633Z",
+ "atualizadoEm": "2026-11-29T17:40:52.671Z",
  "torneios": [
   {
    "id": 3404,
@@ -14466,10 +14466,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "MARIO JOAO BOFF NETO"
+      "h": "GUILHERME SARAIVA DE MORAES FILHO"
      },
      "oe": 24,
-     "n": 16
+     "n": 17
     }
    ],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3501"
@@ -14626,7 +14626,7 @@
      "hora": "13:00",
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": true,
+     "linkResultado": false,
      "res": true,
      "v": {
       "c": "",
