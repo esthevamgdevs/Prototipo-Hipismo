@@ -14444,7 +14444,13 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": true,
-     "oe": 27
+     "oe": 27,
+     "res": true,
+     "n": 6,
+     "v": {
+      "c": "",
+      "h": "EDUARDO ELIAS"
+     }
     },
     {
      "id": 14917,
