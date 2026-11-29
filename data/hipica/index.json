@@ -14584,7 +14584,13 @@
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
      "linkResultado": false,
-     "oe": 139
+     "oe": 139,
+     "res": true,
+     "n": 1,
+     "v": {
+      "c": "",
+      "h": "ESTER PADILHA ABRANTES DE OLIVEIRA"
+     }
     },
     {
      "id": 14933,
