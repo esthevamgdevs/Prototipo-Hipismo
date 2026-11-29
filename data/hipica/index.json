@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-11-29T14:02:09.146Z",
+ "atualizadoEm": "2026-11-29T14:41:07.790Z",
  "torneios": [
   {
    "id": 3404,
@@ -14444,13 +14444,13 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": true,
-     "oe": 27,
      "res": true,
-     "n": 11,
      "v": {
       "c": "",
-      "h": "ALICE MARIA BASILE BRANCO"
-     }
+      "h": "LEANDRO D'AVILA SILVA"
+     },
+     "oe": 27,
+     "n": 16
     },
     {
      "id": 14917,
