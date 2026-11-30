@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-11-30T09:53:38.209Z",
+ "atualizadoEm": "2026-11-30T11:00:57.540Z",
  "torneios": [
   {
    "id": 3404,
@@ -15329,6 +15329,18 @@
     },
     {
      "id": null,
+     "numero": "22",
+     "nome": "0,90M",
+     "desc": "0,90M - ASP/ABERTA 0,90",
+     "altura": 0.9,
+     "dia": "2026-12-05",
+     "hora": "10:00",
+     "pista": "Pista Alberto Viana (Grama)",
+     "gp": false,
+     "linkResultado": false
+    },
+    {
+     "id": null,
      "numero": "18",
      "nome": "1,10M",
      "desc": "1,10M - JCA/ABERTA 1,10/AMA/MA",
@@ -15345,18 +15357,6 @@
      "nome": "1,10M",
      "desc": "1,10M - PMR/CN5",
      "altura": 1.1,
-     "dia": "2026-12-05",
-     "hora": "10:00",
-     "pista": "Pista Alberto Viana (Grama)",
-     "gp": false,
-     "linkResultado": false
-    },
-    {
-     "id": null,
-     "numero": "22",
-     "nome": "0,90M",
-     "desc": "0,90M - ASP/ABERTA 0,90",
-     "altura": 0.9,
      "dia": "2026-12-05",
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
