@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-02T22:20:30.428Z",
+ "atualizadoEm": "2026-12-02T23:00:41.876Z",
  "torneios": [
   {
    "id": 3404,
@@ -14692,7 +14692,7 @@
    "fim": "2026-12-06",
    "provas": [
     {
-     "id": null,
+     "id": 14857,
      "numero": "04",
      "nome": "CN 04 ANOS",
      "desc": "CN 04 ANOS - HC 05 ANOS - 1,05M - CN4/HC 05 ANOS",
@@ -14701,7 +14701,8 @@
      "hora": "09:00",
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 8
     },
     {
      "id": 14845,
@@ -14717,7 +14718,7 @@
      "oe": 78
     },
     {
-     "id": null,
+     "id": 14859,
      "numero": "05",
      "nome": "CN 05 ANOS",
      "desc": "CN 05 ANOS - HC 06 ANOS - 1,15M - CN5/HC 06 ANOS/HC 07 ANOS/HC 08 ANOS",
@@ -14726,7 +14727,8 @@
      "hora": "12:00",
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 36
     },
     {
      "id": 14846,
@@ -14742,7 +14744,7 @@
      "oe": 58
     },
     {
-     "id": null,
+     "id": 14861,
      "numero": "06",
      "nome": "CN 06 ANOS",
      "desc": "CN 06 ANOS - HC 07 ANOS - 1,25M - CN6/HC 07 ANOS",
@@ -14751,7 +14753,8 @@
      "hora": "15:00",
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 43
     },
     {
      "id": 14843,
@@ -14767,7 +14770,7 @@
      "oe": 48
     },
     {
-     "id": null,
+     "id": 14863,
      "numero": "07A",
      "nome": "CN 07 ANOS",
      "desc": "CN 07 ANOS - HC 08 ANOS - 1,35M - CN7/HC 08 ANOS",
@@ -14776,10 +14779,11 @@
      "hora": "18:00",
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 35
     },
     {
-     "id": null,
+     "id": 14865,
      "numero": "07B",
      "nome": "CN 08 ANOS",
      "desc": "CN 08 ANOS - 1,40M - CN8",
@@ -14788,10 +14792,11 @@
      "hora": null,
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 15
     },
     {
-     "id": null,
+     "id": 14841,
      "numero": "03B",
      "nome": "1,30M",
      "desc": "1,30M - AMT/MT - 1,30M - AMT/MT",
@@ -14800,7 +14805,8 @@
      "hora": "19:00",
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 43
     },
     {
      "id": null,
