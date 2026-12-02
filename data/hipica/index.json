@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-02T23:00:41.876Z",
+ "atualizadoEm": "2026-12-02T23:20:33.881Z",
  "torneios": [
   {
    "id": 3404,
@@ -15109,7 +15109,7 @@
      "linkResultado": false
     },
     {
-     "id": null,
+     "id": 10330,
      "numero": "02A",
      "nome": "1,00M",
      "desc": "1,00M - JCB",
@@ -15118,7 +15118,8 @@
      "hora": "11:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 31
     },
     {
      "id": 10306,
