@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-03T16:21:37.861Z",
+ "atualizadoEm": "2026-12-03T17:01:50.182Z",
  "torneios": [
   {
    "id": 3404,
@@ -14758,8 +14758,14 @@
      "hora": "14:00",
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
-     "linkResultado": false,
-     "oe": 60
+     "linkResultado": true,
+     "res": true,
+     "v": {
+      "c": "",
+      "h": "ANDREA GUZZO MUNIZ FERREIRA"
+     },
+     "oe": 60,
+     "n": 1
     },
     {
      "id": 14861,
@@ -14878,7 +14884,7 @@
      "linkResultado": false
     },
     {
-     "id": null,
+     "id": 14838,
      "numero": "09A",
      "nome": "1,20M",
      "desc": "1,20M - MR/JC - 1,20M - JC/MR",
@@ -14887,7 +14893,8 @@
      "hora": "13:00",
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 44
     },
     {
      "id": null,
@@ -14902,7 +14909,7 @@
      "linkResultado": false
     },
     {
-     "id": null,
+     "id": 14835,
      "numero": "09B",
      "nome": "1,20M",
      "desc": "1,20M - AM/M - 1,20M - AM/M",
@@ -14911,7 +14918,8 @@
      "hora": "15:00",
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 45
     },
     {
      "id": null,
@@ -15127,8 +15135,7 @@
      "hora": "09:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10330,
@@ -15178,8 +15185,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10309,
@@ -15191,7 +15197,7 @@
      "hora": "13:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
+     "linkResultado": true,
      "res": true,
      "v": {
       "c": "ISABELLE FERNANDES DE ARAUJO MELO",
@@ -15270,7 +15276,7 @@
      "linkResultado": false
     },
     {
-     "id": null,
+     "id": 10307,
      "numero": "09",
      "nome": "1,00M",
      "desc": "1,00M - AMB/MB",
@@ -15279,7 +15285,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 28
     },
     {
      "id": null,
