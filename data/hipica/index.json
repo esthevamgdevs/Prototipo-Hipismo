@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-03T22:21:38.394Z",
+ "atualizadoEm": "2026-12-03T23:01:14.811Z",
  "torneios": [
   {
    "id": 3404,
@@ -14856,11 +14856,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "DANIELA MIRO DE CAMPOS LAMACCHIA",
-      "h": "DALIVIA Z"
+      "c": "",
+      "h": "LEANDRO D'AVILA SILVA"
      },
      "oe": 42,
-     "n": 19
+     "n": 21
     },
     {
      "id": 14829,
@@ -15167,8 +15167,7 @@
      "hora": "09:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10330,
@@ -15218,8 +15217,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10309,
