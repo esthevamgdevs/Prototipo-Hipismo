@@ -14762,10 +14762,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "IVO ROZA FILHO"
+      "h": "SERGIO HENRIQUES NEVES MARINS"
      },
      "oe": 60,
-     "n": 38
+     "n": 44
     },
     {
      "id": 14861,
@@ -14784,7 +14784,7 @@
       "h": "ZIZOU FLORES (TE)"
      },
      "oe": 48,
-     "n": 11
+     "n": 15
     },
     {
      "id": 14843,
@@ -15142,7 +15142,8 @@
      "hora": "09:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10330,
@@ -15192,7 +15193,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10309,
