@@ -14761,11 +14761,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "",
-      "h": "JOSE LUIZ GUIMARAES DE CARVALHO"
+      "c": "JOSE LUIZ GUIMARAES DE CARVALHO",
+      "h": "QUIET VAN´T ZORGVLIET"
      },
      "oe": 60,
-     "n": 58
+     "n": 59
     },
     {
      "id": 14861,
@@ -14781,10 +14781,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "ANDRE NASCIMENTO XAVIER"
+      "h": "RENATO JUNQUEIRA ARANTES"
      },
      "oe": 48,
-     "n": 24
+     "n": 25
     },
     {
      "id": 14843,
@@ -14836,7 +14836,7 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": false,
-     "oe": 43
+     "oe": 42
     },
     {
      "id": 14829,
@@ -15142,7 +15142,8 @@
      "hora": "09:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10330,
@@ -15192,7 +15193,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10309,
