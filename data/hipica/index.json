@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-03T12:02:14.919Z",
+ "atualizadoEm": "2026-12-03T12:10:48.106Z",
  "torneios": [
   {
    "id": 3404,
@@ -14701,8 +14701,14 @@
      "hora": "09:00",
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": false,
-     "oe": 10
+     "linkResultado": true,
+     "res": true,
+     "v": {
+      "c": "",
+      "h": "ANDRE NASCIMENTO XAVIER"
+     },
+     "oe": 10,
+     "n": 1
     },
     {
      "id": 14845,
@@ -15106,8 +15112,7 @@
      "hora": "09:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
-     "oe": 0
+     "linkResultado": false
     },
     {
      "id": 10330,
@@ -15157,8 +15162,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
-     "oe": 0
+     "linkResultado": false
     },
     {
      "id": 10309,
