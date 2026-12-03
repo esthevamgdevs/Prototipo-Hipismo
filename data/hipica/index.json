@@ -14797,7 +14797,13 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": false,
-     "oe": 47
+     "oe": 47,
+     "res": true,
+     "n": 1,
+     "v": {
+      "c": "Giovanna Baptista B.",
+      "h": "INDY GOLD"
+     }
     },
     {
      "id": 14863,
