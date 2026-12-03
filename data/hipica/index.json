@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-03T14:02:06.263Z",
+ "atualizadoEm": "2026-12-03T14:43:08.163Z",
  "torneios": [
   {
    "id": 3404,
@@ -14724,10 +14724,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "FELIPE MELIUNAS AZEVEDO"
+      "h": "CARLOS EDUARDO MASSENZI FILHO"
      },
      "oe": 81,
-     "n": 45
+     "n": 51
     },
     {
      "id": 14859,
@@ -14740,7 +14740,7 @@
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
      "linkResultado": false,
-     "oe": 37
+     "oe": 38
     },
     {
      "id": 14846,
@@ -14792,7 +14792,7 @@
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
      "linkResultado": false,
-     "oe": 34
+     "oe": 33
     },
     {
      "id": 14865,
@@ -14833,7 +14833,7 @@
      "linkResultado": false
     },
     {
-     "id": null,
+     "id": 14858,
      "numero": "11",
      "nome": "CN 04 ANOS",
      "desc": "CN 04 ANOS - HC 05 ANOS - 1,05M - CN4/HC 05 ANOS",
@@ -14842,7 +14842,8 @@
      "hora": "09:00",
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 10
     },
     {
      "id": null,
@@ -15131,7 +15132,7 @@
      "hora": "11:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
+     "linkResultado": true,
      "res": true,
      "v": {
       "c": "SERGIO MOURAO CORREA LIMA",
@@ -15150,7 +15151,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
+     "linkResultado": true,
      "res": true,
      "v": {
       "c": "Rafaella De A. D. A.",
@@ -15249,7 +15250,7 @@
      "n": 31
     },
     {
-     "id": null,
+     "id": 10301,
      "numero": "08",
      "nome": "0,90M",
      "desc": "0,90M - ASP/ABERTA 0,90",
@@ -15258,7 +15259,8 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 0
     },
     {
      "id": null,
