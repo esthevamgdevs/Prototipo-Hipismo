@@ -14835,7 +14835,13 @@
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
      "linkResultado": false,
-     "oe": 18
+     "oe": 18,
+     "res": true,
+     "n": 1,
+     "v": {
+      "c": "",
+      "h": "PEDRO HENRIQUE ARANTES TAVORA DE MATOS"
+     }
     },
     {
      "id": 14841,
@@ -14848,7 +14854,13 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": false,
-     "oe": 42
+     "oe": 42,
+     "res": true,
+     "n": 1,
+     "v": {
+      "c": "",
+      "h": "FLAVIA HELENA JUNQUEIRA LOPES"
+     }
     },
     {
      "id": 14829,
@@ -15155,7 +15167,8 @@
      "hora": "09:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10330,
@@ -15205,7 +15218,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10309,
