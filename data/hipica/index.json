@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-03T23:01:14.811Z",
+ "atualizadoEm": "2026-12-03T23:41:24.404Z",
  "torneios": [
   {
    "id": 3404,
@@ -14857,10 +14857,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "MARCO ANTONIO MODESTO FILHO"
+      "h": "RIMANTAS SIPAS"
      },
      "oe": 42,
-     "n": 35
+     "n": 39
     },
     {
      "id": 14829,
@@ -15167,8 +15167,7 @@
      "hora": "09:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10330,
@@ -15218,8 +15217,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10309,
@@ -15332,8 +15330,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
-     "oe": 0
+     "linkResultado": false
     },
     {
      "id": 10322,
