@@ -14761,11 +14761,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "",
-      "h": "GABRIEL DE QUEIROZ GOUVEIA"
+      "c": "MAIQUE WILLIAN VENANCIO",
+      "h": "CATTOUCCHKA HERO Z BR"
      },
      "oe": 60,
-     "n": 27
+     "n": 31
     },
     {
      "id": 14861,
@@ -14778,7 +14778,13 @@
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
      "linkResultado": false,
-     "oe": 48
+     "oe": 48,
+     "res": true,
+     "n": 1,
+     "v": {
+      "c": "",
+      "h": "RUY JACINTO DE CAMARGO PACHECO"
+     }
     },
     {
      "id": 14843,
@@ -14804,7 +14810,7 @@
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
      "linkResultado": false,
-     "oe": 32
+     "oe": 31
     },
     {
      "id": 14865,
@@ -15135,7 +15141,8 @@
      "hora": "09:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10330,
@@ -15185,7 +15192,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10309,
