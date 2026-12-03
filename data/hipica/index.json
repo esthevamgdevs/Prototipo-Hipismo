@@ -14762,10 +14762,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "3° SGT PASSAMANI"
+      "h": "GABRIEL DE QUEIROZ GOUVEIA"
      },
      "oe": 60,
-     "n": 22
+     "n": 27
     },
     {
      "id": 14861,
@@ -15273,7 +15273,8 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 0
     },
     {
      "id": 10307,
