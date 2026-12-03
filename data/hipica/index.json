@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-03T13:21:50.529Z",
+ "atualizadoEm": "2026-12-03T14:02:06.263Z",
  "torneios": [
   {
    "id": 3404,
@@ -14723,11 +14723,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "",
-      "h": "BRUNO CHAVES PESSANHA"
+      "c": "3° SGT PASSAMANI",
+      "h": "JUST IN LOVE POLANA"
      },
      "oe": 81,
-     "n": 28
+     "n": 30
     },
     {
      "id": 14859,
@@ -14740,7 +14740,7 @@
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
      "linkResultado": false,
-     "oe": 35
+     "oe": 37
     },
     {
      "id": 14846,
@@ -14779,7 +14779,7 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": false,
-     "oe": 46
+     "oe": 47
     },
     {
      "id": 14863,
