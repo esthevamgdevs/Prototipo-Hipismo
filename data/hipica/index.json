@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-03T15:09:16.937Z",
+ "atualizadoEm": "2026-12-03T15:41:35.995Z",
  "torneios": [
   {
    "id": 3404,
@@ -14724,10 +14724,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "MATHEUS RIGINIK SANT ANNA"
+      "h": "NELSON BRAIDO NETO"
      },
      "oe": 81,
-     "n": 72
+     "n": 77
     },
     {
      "id": 14859,
@@ -14739,7 +14739,7 @@
      "hora": "12:00",
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": true,
+     "linkResultado": false,
      "res": true,
      "v": {
       "c": "",
@@ -15126,8 +15126,7 @@
      "hora": "09:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10330,
@@ -15177,8 +15176,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10309,
