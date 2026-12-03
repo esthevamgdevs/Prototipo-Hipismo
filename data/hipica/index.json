@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-03T11:22:17.534Z",
+ "atualizadoEm": "2026-12-03T12:02:14.919Z",
  "torneios": [
   {
    "id": 3404,
@@ -14702,7 +14702,7 @@
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
      "linkResultado": false,
-     "oe": 8
+     "oe": 10
     },
     {
      "id": 14845,
@@ -14728,7 +14728,7 @@
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
      "linkResultado": false,
-     "oe": 36
+     "oe": 35
     },
     {
      "id": 14846,
@@ -14741,7 +14741,7 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": false,
-     "oe": 58
+     "oe": 56
     },
     {
      "id": 14861,
@@ -14754,7 +14754,7 @@
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
      "linkResultado": false,
-     "oe": 43
+     "oe": 42
     },
     {
      "id": 14843,
@@ -14767,7 +14767,7 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": false,
-     "oe": 48
+     "oe": 46
     },
     {
      "id": 14863,
@@ -14780,7 +14780,7 @@
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
      "linkResultado": false,
-     "oe": 35
+     "oe": 34
     },
     {
      "id": 14865,
