@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-03T19:01:23.905Z",
+ "atualizadoEm": "2026-12-03T20:12:52.167Z",
  "torneios": [
   {
    "id": 3404,
@@ -14796,14 +14796,14 @@
      "hora": "17:00",
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
-     "linkResultado": false,
-     "oe": 47,
+     "linkResultado": true,
      "res": true,
-     "n": 1,
      "v": {
-      "c": "Giovanna Baptista B.",
-      "h": "INDY GOLD"
-     }
+      "c": "",
+      "h": "FILIPPO COLLI"
+     },
+     "oe": 47,
+     "n": 6
     },
     {
      "id": 14863,
@@ -14829,7 +14829,7 @@
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
      "linkResultado": false,
-     "oe": 15
+     "oe": 18
     },
     {
      "id": 14841,
@@ -14842,7 +14842,7 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": false,
-     "oe": 42
+     "oe": 43
     },
     {
      "id": 14829,
@@ -14932,7 +14932,7 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": false,
-     "oe": 45
+     "oe": 44
     },
     {
      "id": null,
@@ -15269,7 +15269,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
+     "linkResultado": true,
      "res": true,
      "v": {
       "c": "TIAGO OLIVA SCHIETTI",
@@ -15313,7 +15313,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 0
     },
     {
      "id": 10322,
