@@ -14762,10 +14762,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "RAPHAEL HALABAN"
+      "h": "TIAGO MESQUITA"
      },
      "oe": 60,
-     "n": 5
+     "n": 12
     },
     {
      "id": 14861,
@@ -14778,7 +14778,7 @@
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
      "linkResultado": false,
-     "oe": 42
+     "oe": 48
     },
     {
      "id": 14843,
@@ -15135,7 +15135,8 @@
      "hora": "09:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10330,
@@ -15185,7 +15186,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10309,
