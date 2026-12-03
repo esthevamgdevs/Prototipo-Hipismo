@@ -14723,11 +14723,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "",
-      "h": "ALESSANDRA PANETTO MARQUES"
+      "c": "3º SARGENTO THIAGO RHAVY DE SA E SILVA",
+      "h": "PEPITA VD BISSCHOP BR"
      },
      "oe": 81,
-     "n": 56
+     "n": 59
     },
     {
      "id": 14859,
@@ -14740,7 +14740,13 @@
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
      "linkResultado": false,
-     "oe": 38
+     "oe": 38,
+     "res": true,
+     "n": 2,
+     "v": {
+      "c": "",
+      "h": "SERGIO HENRIQUES NEVES MARINS"
+     }
     },
     {
      "id": 14846,
