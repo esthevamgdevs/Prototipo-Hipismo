@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-03T20:12:52.167Z",
+ "atualizadoEm": "2026-12-03T20:52:20.742Z",
  "torneios": [
   {
    "id": 3404,
@@ -14800,10 +14800,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "BERNARDO KRAUS GUERRA"
+      "h": "MARCELA COSTA MARCO ANTONIO"
      },
      "oe": 47,
-     "n": 21
+     "n": 26
     },
     {
      "id": 14863,
@@ -14842,7 +14842,7 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": false,
-     "oe": 43
+     "oe": 42
     },
     {
      "id": 14829,
@@ -15148,7 +15148,7 @@
      "hora": "09:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
+     "linkResultado": false,
      "oe": 0
     },
     {
@@ -15288,7 +15288,8 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 0
     },
     {
      "id": 10307,
@@ -15313,8 +15314,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
-     "oe": 0
+     "linkResultado": false
     },
     {
      "id": 10322,
@@ -15395,7 +15395,7 @@
      "oe": 39
     },
     {
-     "id": null,
+     "id": 10316,
      "numero": "13",
      "nome": "1,20M",
      "desc": "1,20M - JC/MR/AM/M/SR 1,20/CN6",
@@ -15404,10 +15404,11 @@
      "hora": "15:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 38
     },
     {
-     "id": null,
+     "id": 10319,
      "numero": "14",
      "nome": "1,30M",
      "desc": "1,30M - JCT/PJR/SE/AMT/MT/CN7",
@@ -15416,7 +15417,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 26
     },
     {
      "id": 10321,
