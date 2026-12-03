@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-03T21:41:19.657Z",
+ "atualizadoEm": "2026-12-03T22:21:38.394Z",
  "torneios": [
   {
    "id": 3404,
@@ -14834,14 +14834,14 @@
      "hora": null,
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": false,
-     "oe": 18,
+     "linkResultado": true,
      "res": true,
-     "n": 1,
      "v": {
       "c": "",
-      "h": "PEDRO HENRIQUE ARANTES TAVORA DE MATOS"
-     }
+      "h": "FELIPE JACINTO DE CAMARGO PACHECO"
+     },
+     "oe": 18,
+     "n": 6
     },
     {
      "id": 14841,
@@ -14853,14 +14853,14 @@
      "hora": "19:00",
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
-     "linkResultado": false,
-     "oe": 42,
+     "linkResultado": true,
      "res": true,
-     "n": 1,
      "v": {
       "c": "",
-      "h": "FLAVIA HELENA JUNQUEIRA LOPES"
-     }
+      "h": "NATHANA MARTINS BEDRAN CALIL"
+     },
+     "oe": 42,
+     "n": 6
     },
     {
      "id": 14829,
@@ -15167,8 +15167,7 @@
      "hora": "09:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10330,
@@ -15218,8 +15217,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10309,
