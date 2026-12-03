@@ -14721,7 +14721,13 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": true,
-     "oe": 81
+     "oe": 81,
+     "res": true,
+     "n": 1,
+     "v": {
+      "c": "",
+      "h": "THIAGO MATTOS"
+     }
     },
     {
      "id": 14859,
