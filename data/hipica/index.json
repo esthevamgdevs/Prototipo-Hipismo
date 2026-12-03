@@ -14800,10 +14800,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "OLIVIA PASTORE VILELA"
+      "h": "LUIZA CASALE FAUVEL DE MORAES"
      },
      "oe": 47,
-     "n": 37
+     "n": 42
     },
     {
      "id": 14863,
@@ -14819,10 +14819,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "ADIR DIAS DE ABREU JUNIOR"
+      "h": "JOSE ROBERTO REYNOSO FERNANDEZ FILHO"
      },
      "oe": 31,
-     "n": 11
+     "n": 15
     },
     {
      "id": 14865,
@@ -14900,7 +14900,7 @@
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
      "linkResultado": false,
-     "oe": 38
+     "oe": 37
     },
     {
      "id": 14838,
@@ -15155,7 +15155,8 @@
      "hora": "09:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10330,
@@ -15205,7 +15206,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10309,
