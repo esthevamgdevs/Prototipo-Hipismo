@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-03T17:10:44.183Z",
+ "atualizadoEm": "2026-12-03T17:41:24.740Z",
  "torneios": [
   {
    "id": 3404,
@@ -14762,10 +14762,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "GABRIEL KAYAN SOARES MAGALHAES"
+      "h": "3° SGT PASSAMANI"
      },
      "oe": 60,
-     "n": 17
+     "n": 22
     },
     {
      "id": 14861,
@@ -15135,8 +15135,7 @@
      "hora": "09:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10330,
@@ -15186,8 +15185,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10309,
@@ -15218,7 +15216,7 @@
      "hora": "13:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
+     "linkResultado": true,
      "res": true,
      "v": {
       "c": "3º Sargento T. R. D. S. E. S.",
@@ -15300,8 +15298,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
-     "oe": 0
+     "linkResultado": false
     },
     {
      "id": 10322,
