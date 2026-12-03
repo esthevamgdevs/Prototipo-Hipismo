@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-03T00:10:13.585Z",
+ "atualizadoEm": "2026-12-03T10:02:46.651Z",
  "torneios": [
   {
    "id": 3404,
@@ -15106,7 +15106,8 @@
      "hora": "09:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 0
     },
     {
      "id": 10330,
@@ -15119,7 +15120,13 @@
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
      "linkResultado": false,
-     "oe": 31
+     "res": true,
+     "v": {
+      "c": "SERGIO MOURAO CORREA LIMA",
+      "h": "GENEVE M (IA)"
+     },
+     "oe": 31,
+     "n": 26
     },
     {
      "id": 10306,
@@ -15132,7 +15139,13 @@
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
      "linkResultado": false,
-     "oe": 16
+     "res": true,
+     "v": {
+      "c": "Rafaella De A. D. A.",
+      "h": "BERENICE"
+     },
+     "oe": 16,
+     "n": 16
     },
     {
      "id": 10303,
@@ -15144,7 +15157,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 0
     },
     {
      "id": 10309,
@@ -15157,7 +15171,13 @@
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
      "linkResultado": false,
-     "oe": 4
+     "res": true,
+     "v": {
+      "c": "ISABELLE FERNANDES DE ARAUJO MELO",
+      "h": "FLOR"
+     },
+     "oe": 4,
+     "n": 4
     },
     {
      "id": 10312,
@@ -15170,7 +15190,13 @@
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
      "linkResultado": false,
-     "oe": 39
+     "res": true,
+     "v": {
+      "c": "3º Sargento T. R. D. S. E. S.",
+      "h": "LEIPZIG COOPER (IA)"
+     },
+     "oe": 39,
+     "n": 39
     },
     {
      "id": 10315,
@@ -15183,7 +15209,13 @@
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
      "linkResultado": false,
-     "oe": 23
+     "res": true,
+     "v": {
+      "c": "CHARLIE BAYS",
+      "h": "NINETY STONE PULLMAN"
+     },
+     "oe": 23,
+     "n": 23
     },
     {
      "id": 10318,
@@ -15196,7 +15228,13 @@
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
      "linkResultado": false,
-     "oe": 36
+     "res": true,
+     "v": {
+      "c": "TIAGO OLIVA SCHIETTI",
+      "h": "ARTHOS"
+     },
+     "oe": 36,
+     "n": 31
     },
     {
      "id": null,
@@ -15235,7 +15273,7 @@
      "linkResultado": false
     },
     {
-     "id": null,
+     "id": 10322,
      "numero": "15",
      "nome": "PRE INIC",
      "desc": "0,40M - PRE INIC",
@@ -15244,7 +15282,8 @@
      "hora": "10:30",
      "pista": "Pista Weldon Nogueira (Areia)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 46
     },
     {
      "id": null,
@@ -15259,7 +15298,7 @@
      "linkResultado": false
     },
     {
-     "id": null,
+     "id": 10324,
      "numero": "16",
      "nome": "0,60M",
      "desc": "0,60M - PREL/HORS CONCURS",
@@ -15268,10 +15307,11 @@
      "hora": "12:30",
      "pista": "Pista Weldon Nogueira (Areia)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 48
     },
     {
-     "id": null,
+     "id": 10326,
      "numero": "17",
      "nome": "0,80M",
      "desc": "0,80M - PRIN/HORS CONCURS",
@@ -15280,7 +15320,8 @@
      "hora": null,
      "pista": "Pista Weldon Nogueira (Areia)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 32
     },
     {
      "id": null,
@@ -15331,7 +15372,7 @@
      "linkResultado": false
     },
     {
-     "id": null,
+     "id": 10321,
      "numero": "25",
      "nome": "0,20M",
      "desc": "0,20M - GINCANA/\"X\"",
@@ -15340,7 +15381,8 @@
      "hora": "09:00",
      "pista": "Pista Weldon Nogueira (Areia)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 27
     },
     {
      "id": null,
