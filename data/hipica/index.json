@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-03T21:11:18.001Z",
+ "atualizadoEm": "2026-12-03T21:41:19.657Z",
  "torneios": [
   {
    "id": 3404,
@@ -14799,11 +14799,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "",
-      "h": "LUIZA CASALE FAUVEL DE MORAES"
+      "c": "Theo Seebacher B. J.",
+      "h": "SL ONIX"
      },
      "oe": 47,
-     "n": 42
+     "n": 46
     },
     {
      "id": 14863,
@@ -14818,11 +14818,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "",
-      "h": "JOSE ROBERTO REYNOSO FERNANDEZ FILHO"
+      "c": "PEDRO HENRIQUE ARANTES TAVORA DE MATOS",
+      "h": "GB ELDORADO (TE)"
      },
      "oe": 31,
-     "n": 15
+     "n": 20
     },
     {
      "id": 14865,
@@ -15155,8 +15155,7 @@
      "hora": "09:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10330,
@@ -15206,8 +15205,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10309,
