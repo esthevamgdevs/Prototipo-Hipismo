@@ -14837,11 +14837,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "",
-      "h": "MAIQUE WILLIAN VENANCIO"
+      "c": "PEDRO HENRIQUE ARANTES TAVORA DE MATOS",
+      "h": "HPH CELINE TRV (TE)"
      },
      "oe": 18,
-     "n": 16
+     "n": 18
     },
     {
      "id": 14841,
@@ -14856,11 +14856,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "",
-      "h": "ALESSANDRA PANETTO MARQUES"
+      "c": "DANIELA MIRO DE CAMPOS LAMACCHIA",
+      "h": "DALIVIA Z"
      },
      "oe": 42,
-     "n": 15
+     "n": 19
     },
     {
      "id": 14829,
@@ -15167,7 +15167,8 @@
      "hora": "09:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10330,
@@ -15217,7 +15218,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10309,
