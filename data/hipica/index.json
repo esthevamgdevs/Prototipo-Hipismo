@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-03T18:21:45.009Z",
+ "atualizadoEm": "2026-12-03T19:01:23.905Z",
  "torneios": [
   {
    "id": 3404,
@@ -14762,10 +14762,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "ALEXANDRE GADELHA"
+      "h": "JOSE LUIZ GUIMARAES DE CARVALHO"
      },
      "oe": 60,
-     "n": 53
+     "n": 58
     },
     {
      "id": 14861,
@@ -14781,10 +14781,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "BERNARDO BRAGA DE ALBUQUERQUE PEREIRA"
+      "h": "ANDRE NASCIMENTO XAVIER"
      },
      "oe": 48,
-     "n": 23
+     "n": 24
     },
     {
      "id": 14843,
@@ -15142,8 +15142,7 @@
      "hora": "09:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10330,
@@ -15193,8 +15192,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10309,
@@ -15244,7 +15242,7 @@
      "hora": "15:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
+     "linkResultado": true,
      "res": true,
      "v": {
       "c": "CHARLIE BAYS",
