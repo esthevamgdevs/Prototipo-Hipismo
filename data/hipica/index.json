@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-03T20:52:20.742Z",
+ "atualizadoEm": "2026-12-03T21:11:18.001Z",
  "torneios": [
   {
    "id": 3404,
@@ -14800,10 +14800,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "MARIA PORTO VALENTE"
+      "h": "MARINA ARGUELLO CARNEVALE"
      },
      "oe": 47,
-     "n": 27
+     "n": 31
     },
     {
      "id": 14863,
@@ -14815,8 +14815,14 @@
      "hora": "18:00",
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": false,
-     "oe": 31
+     "linkResultado": true,
+     "res": true,
+     "v": {
+      "c": "",
+      "h": "FELIPE FERREIRA FIGUEIREDO"
+     },
+     "oe": 31,
+     "n": 5
     },
     {
      "id": 14865,
@@ -14910,7 +14916,7 @@
      "oe": 44
     },
     {
-     "id": null,
+     "id": 14862,
      "numero": "13",
      "nome": "CN 06 ANOS",
      "desc": "CN 06 ANOS - HC 07 ANOS - 1,25M - CN6/HC 07 ANOS",
@@ -14919,7 +14925,8 @@
      "hora": "13:00",
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 48
     },
     {
      "id": 14835,
@@ -15148,8 +15155,7 @@
      "hora": "09:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10330,
@@ -15199,8 +15205,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10309,
@@ -15288,8 +15293,7 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
-     "oe": 0
+     "linkResultado": false
     },
     {
      "id": 10307,
@@ -15764,7 +15768,7 @@
    "nome": "COPA DO BRASIL 2026 - INICIANTE",
    "modalidade": "SALTO PARA INICIANTES",
    "local": "CLUBE HIPICO DE SANTO AMARO",
-   "status": "Inscrições Encerradas",
+   "status": "Inscrições Abertas",
    "inicio": "2026-12-09",
    "fim": "2026-12-13",
    "provas": [
