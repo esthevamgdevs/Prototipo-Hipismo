@@ -14924,7 +14924,13 @@
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
      "linkResultado": false,
-     "oe": 37
+     "oe": 37,
+     "res": true,
+     "n": 1,
+     "v": {
+      "c": "",
+      "h": "KITARO FIORAVANTE BALDAIA"
+     }
     },
     {
      "id": 14838,
