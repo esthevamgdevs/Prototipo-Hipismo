@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-03T23:41:24.404Z",
+ "atualizadoEm": "2026-12-04T00:11:58.644Z",
  "torneios": [
   {
    "id": 3404,
@@ -15153,7 +15153,7 @@
    "nome": "2A. COPA LEÃO DO NORTE",
    "modalidade": "SALTO",
    "local": "CAXANGA GOLF & COUNTRY CLUB",
-   "status": "Inscrições Abertas",
+   "status": "Torneio em Andamento",
    "inicio": "2026-12-03",
    "fim": "2026-12-06",
    "provas": [
@@ -15167,7 +15167,8 @@
      "hora": "09:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10330,
@@ -15217,7 +15218,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10309,
