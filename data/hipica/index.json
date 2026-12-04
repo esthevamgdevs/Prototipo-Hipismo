@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-04T14:04:16.716Z",
+ "atualizadoEm": "2026-12-04T14:42:21.007Z",
  "torneios": [
   {
    "id": 3404,
@@ -14914,10 +14914,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "ANA LUISA MAGALHAES FRAGALI"
+      "h": "MARIA VALENTE GIUNCHETTI"
      },
      "oe": 42,
-     "n": 28
+     "n": 34
     },
     {
      "id": 14860,
@@ -14929,7 +14929,7 @@
      "hora": "10:30",
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": true,
+     "linkResultado": false,
      "res": true,
      "v": {
       "c": "BARTHOLOMEU BUENO DE MIRANDA NETO",
@@ -15014,7 +15014,7 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": false,
-     "oe": 75
+     "oe": 76
     },
     {
      "id": null,
@@ -15196,8 +15196,7 @@
      "hora": "09:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10330,
@@ -15247,8 +15246,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10309,
@@ -15336,8 +15334,7 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10307,
@@ -15368,8 +15365,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10322,
@@ -15570,8 +15566,7 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
-     "oe": 0
+     "linkResultado": false
     },
     {
      "id": null,
