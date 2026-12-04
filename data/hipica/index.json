@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-04T11:21:53.689Z",
+ "atualizadoEm": "2026-12-04T12:01:57.153Z",
  "torneios": [
   {
    "id": 3404,
@@ -14872,8 +14872,14 @@
      "hora": "09:00",
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
-     "linkResultado": false,
-     "oe": 38
+     "linkResultado": true,
+     "res": true,
+     "v": {
+      "c": "",
+      "h": "BERNARDO SANCHEZ AGAPITO DA VEIGA"
+     },
+     "oe": 38,
+     "n": 2
     },
     {
      "id": 14858,
