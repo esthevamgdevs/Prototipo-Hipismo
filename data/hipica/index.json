@@ -14990,10 +14990,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "BIANCA HAEGLER"
+      "h": "ANA PAULA CASELANI MATTE"
      },
      "oe": 46,
-     "n": 6
+     "n": 11
     },
     {
      "id": 14864,
@@ -15389,7 +15389,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10322,
