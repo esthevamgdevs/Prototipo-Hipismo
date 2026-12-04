@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-04T18:13:07.528Z",
+ "atualizadoEm": "2026-12-04T18:52:34.845Z",
  "torneios": [
   {
    "id": 3404,
@@ -14989,11 +14989,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "",
-      "h": "GILBERTO JUNQUEIRA LOPES"
+      "c": "ARIE CARNEIRO",
+      "h": "SAN PLA VIGO XANGO (IA)"
      },
      "oe": 46,
-     "n": 23
+     "n": 26
     },
     {
      "id": 14864,
@@ -15006,7 +15006,7 @@
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
      "linkResultado": false,
-     "oe": 32
+     "oe": 33
     },
     {
      "id": 14866,
@@ -15061,7 +15061,7 @@
      "oe": 18
     },
     {
-     "id": null,
+     "id": 14839,
      "numero": "15A",
      "nome": "1,20M",
      "desc": "1,20M - MR/JC - 1,20M - JC/MR",
@@ -15070,7 +15070,8 @@
      "hora": "09:00",
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 45
     },
     {
      "id": null,
@@ -15616,8 +15617,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
-     "oe": 0
+     "linkResultado": false
     },
     {
      "id": null,
