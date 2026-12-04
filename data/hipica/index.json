@@ -14876,10 +14876,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "HASSAN SOUEID"
+      "h": "RAFAEL MILAN"
      },
      "oe": 38,
-     "n": 28
+     "n": 34
     },
     {
      "id": 14858,
@@ -14924,7 +14924,7 @@
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
      "linkResultado": false,
-     "oe": 36
+     "oe": 37
     },
     {
      "id": 14838,
@@ -15317,7 +15317,8 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10307,
@@ -15348,7 +15349,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 0
     },
     {
      "id": 10322,
