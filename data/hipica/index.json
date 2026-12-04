@@ -14876,10 +14876,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "CAMILA FLORES FONSECA MORETZSOHN"
+      "h": "SERGIO AZEVEDO CUNHA"
      },
      "oe": 38,
-     "n": 12
+     "n": 17
     },
     {
      "id": 14858,
@@ -14892,7 +14892,13 @@
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
      "linkResultado": false,
-     "oe": 10
+     "oe": 10,
+     "res": true,
+     "n": 1,
+     "v": {
+      "c": "",
+      "h": "GABRIEL DE QUEIROZ GOUVEIA"
+     }
     },
     {
      "id": 14832,
