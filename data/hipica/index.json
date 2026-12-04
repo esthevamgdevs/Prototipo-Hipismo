@@ -15047,10 +15047,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "ROGERIO OTTONI ANGELINI"
+      "h": "ANDRE FONSECA MOURA"
      },
      "oe": 76,
-     "n": 35
+     "n": 40
     },
     {
      "id": 14851,
@@ -15408,7 +15408,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10322,
