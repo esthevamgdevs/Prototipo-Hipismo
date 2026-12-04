@@ -14949,7 +14949,13 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": false,
-     "oe": 47
+     "oe": 47,
+     "res": true,
+     "n": 1,
+     "v": {
+      "c": "",
+      "h": "JULIA LAFAYETTE DE ALMEIDA BENTES"
+     }
     },
     {
      "id": 14862,
@@ -14962,7 +14968,13 @@
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
      "linkResultado": false,
-     "oe": 49
+     "oe": 49,
+     "res": true,
+     "n": 3,
+     "v": {
+      "c": "",
+      "h": "KITARO FIORAVANTE BALDAIA"
+     }
     },
     {
      "id": 14835,
