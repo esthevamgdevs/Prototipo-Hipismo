@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-04T12:13:16.055Z",
+ "atualizadoEm": "2026-12-04T12:41:34.065Z",
  "torneios": [
   {
    "id": 3404,
@@ -14876,10 +14876,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "SERGIO AZEVEDO CUNHA"
+      "h": "FELIPE DI BIASE MONTEIRO VALENTE"
      },
      "oe": 38,
-     "n": 17
+     "n": 23
     },
     {
      "id": 14858,
@@ -14891,14 +14891,14 @@
      "hora": "09:00",
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": false,
-     "oe": 10,
+     "linkResultado": true,
      "res": true,
-     "n": 1,
      "v": {
       "c": "",
       "h": "GABRIEL DE QUEIROZ GOUVEIA"
-     }
+     },
+     "oe": 10,
+     "n": 1
     },
     {
      "id": 14832,
@@ -15317,8 +15317,7 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10307,
@@ -15330,7 +15329,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
+     "linkResultado": true,
      "res": true,
      "v": {
       "c": "KAUANY VITORIA ALVES DE LIMA",
@@ -15349,8 +15348,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
-     "oe": 0
+     "linkResultado": false
     },
     {
      "id": 10322,
