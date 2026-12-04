@@ -15046,11 +15046,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "FELIPE JUARES DE LIMA",
-      "h": "ARINESS FLORES (TE)"
+      "c": "",
+      "h": "ARTHEMUS DE ALMEIDA"
      },
      "oe": 76,
-     "n": 25
+     "n": 26
     },
     {
      "id": 14851,
@@ -15377,7 +15377,8 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10307,
