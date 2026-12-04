@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-04T20:53:13.908Z",
+ "atualizadoEm": "2026-12-04T21:11:00.475Z",
  "torneios": [
   {
    "id": 3404,
@@ -15008,11 +15008,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "RAFAEL MIRANDA",
-      "h": "ARGENTINA DAS UMBURANAS (TE)"
+      "c": "",
+      "h": "JOSE LUIZ GUIMARAES DE CARVALHO"
      },
      "oe": 33,
-     "n": 30
+     "n": 31
     },
     {
      "id": 14866,
@@ -15043,14 +15043,14 @@
      "hora": "18:00",
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
-     "linkResultado": false,
-     "oe": 76,
+     "linkResultado": true,
      "res": true,
-     "n": 1,
      "v": {
       "c": "",
-      "h": "KENDALL GABRIEL TEIXEIRA DE MOURA"
-     }
+      "h": "GABRIELLA MIGUEL"
+     },
+     "oe": 76,
+     "n": 5
     },
     {
      "id": 14851,
@@ -15377,8 +15377,7 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10307,
