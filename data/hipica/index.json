@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-04T17:42:28.293Z",
+ "atualizadoEm": "2026-12-04T18:13:07.528Z",
  "torneios": [
   {
    "id": 3404,
@@ -14742,11 +14742,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "",
-      "h": "KAIO URIAS DA SILVA"
+      "c": "BERNARDO BRAGA DE ALBUQUERQUE PEREIRA",
+      "h": "ROXY IHB (TE)"
      },
      "oe": 38,
-     "n": 4
+     "n": 17
     },
     {
      "id": 14846,
@@ -14822,7 +14822,7 @@
       "h": "GB ELDORADO (TE)"
      },
      "oe": 31,
-     "n": 23
+     "n": 24
     },
     {
      "id": 14865,
@@ -14967,7 +14967,7 @@
      "hora": "13:00",
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": false,
+     "linkResultado": true,
      "res": true,
      "v": {
       "c": "LUIZ EDUARDO REQUIAO STRUTZ",
@@ -14987,13 +14987,13 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": true,
-     "oe": 46,
      "res": true,
-     "n": 1,
      "v": {
       "c": "",
-      "h": "JANICE AMBROSIO MERZVINSKAS"
-     }
+      "h": "BIANCA HAEGLER"
+     },
+     "oe": 46,
+     "n": 6
     },
     {
      "id": 14864,
@@ -15389,8 +15389,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10322,
@@ -15459,7 +15458,7 @@
      "hora": null,
      "pista": "Pista Weldon Nogueira (Areia)",
      "gp": false,
-     "linkResultado": false,
+     "linkResultado": true,
      "res": true,
      "v": {
       "c": "Gustavo Salek L.",
@@ -15516,7 +15515,7 @@
      "hora": "15:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
+     "linkResultado": true,
      "res": true,
      "v": {
       "c": "TIAGO OLIVA SCHIETTI",
@@ -15616,7 +15615,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 0
     },
     {
      "id": null,
