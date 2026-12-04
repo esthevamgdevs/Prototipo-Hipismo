@@ -14914,10 +14914,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "MARIA VALENTE GIUNCHETTI"
+      "h": "JULIA PENTEADO SANDRINI"
      },
      "oe": 42,
-     "n": 34
+     "n": 39
     },
     {
      "id": 14860,
@@ -15334,7 +15334,8 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10307,
@@ -15365,7 +15366,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10322,
