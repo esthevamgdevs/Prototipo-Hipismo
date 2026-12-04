@@ -15047,10 +15047,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "FELIPE JUARES DE LIMA"
+      "h": "ANTONIO FORTINO NETO"
      },
      "oe": 76,
-     "n": 10
+     "n": 15
     },
     {
      "id": 14851,
@@ -15377,7 +15377,8 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10307,
