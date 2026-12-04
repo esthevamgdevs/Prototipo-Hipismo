@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-04T00:11:58.644Z",
+ "atualizadoEm": "2026-12-04T02:01:04.695Z",
  "torneios": [
   {
    "id": 3404,
@@ -15307,7 +15307,8 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 0
     },
     {
      "id": 10307,
