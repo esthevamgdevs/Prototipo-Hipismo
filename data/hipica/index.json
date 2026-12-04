@@ -14914,10 +14914,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "LARA MUNHOZ PACHECO"
+      "h": "LARISSA MAGAZONI ALVES"
      },
      "oe": 42,
-     "n": 14
+     "n": 18
     },
     {
      "id": 14860,
@@ -14932,11 +14932,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "",
-      "h": "BARTHOLOMEU BUENO DE MIRANDA NETO"
+      "c": "BARTHOLOMEU BUENO DE MIRANDA NETO",
+      "h": "BEST BOY FLORES FARGO"
      },
      "oe": 37,
-     "n": 12
+     "n": 14
     },
     {
      "id": 14838,
@@ -15336,7 +15336,8 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10307,
@@ -15367,7 +15368,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10322,
