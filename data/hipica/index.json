@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-04T19:33:19.973Z",
+ "atualizadoEm": "2026-12-04T20:13:34.752Z",
  "torneios": [
   {
    "id": 3404,
@@ -15024,8 +15024,14 @@
      "hora": null,
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": false,
-     "oe": 17
+     "linkResultado": true,
+     "res": true,
+     "v": {
+      "c": "GUILHERME DUTRA FORONI",
+      "h": "HSF JAZZ (TE)"
+     },
+     "oe": 17,
+     "n": 2
     },
     {
      "id": 14847,
@@ -15080,7 +15086,7 @@
      "oe": 45
     },
     {
-     "id": null,
+     "id": 14836,
      "numero": "15B",
      "nome": "1,20M",
      "desc": "1,20M - AM/M - 1,20M - AM/M",
@@ -15089,7 +15095,8 @@
      "hora": "11:00",
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 45
     },
     {
      "id": 14849,
@@ -15226,7 +15233,8 @@
      "hora": "09:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10330,
@@ -15276,7 +15284,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10309,
@@ -15396,8 +15405,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10322,
@@ -15542,7 +15550,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
+     "linkResultado": true,
      "res": true,
      "v": {
       "c": "Isabela Ferruci B.",
@@ -15598,7 +15606,8 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 0
     },
     {
      "id": 10308,
@@ -15663,7 +15672,7 @@
      "linkResultado": false
     },
     {
-     "id": null,
+     "id": 10325,
      "numero": "27",
      "nome": "0,60M",
      "desc": "0,60M - PREL/HORS CONCURS",
@@ -15672,10 +15681,11 @@
      "hora": "12:30",
      "pista": "Pista Weldon Nogueira (Areia)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 31
     },
     {
-     "id": null,
+     "id": 10327,
      "numero": "28",
      "nome": "0,80M",
      "desc": "0,80M - PRIN/HORS CONCURS",
@@ -15684,7 +15694,8 @@
      "hora": null,
      "pista": "Pista Weldon Nogueira (Areia)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 32
     },
     {
      "id": 10332,
