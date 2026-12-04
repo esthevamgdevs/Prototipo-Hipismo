@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-04T16:32:44.179Z",
+ "atualizadoEm": "2026-12-04T17:12:20.612Z",
  "torneios": [
   {
    "id": 3404,
@@ -14952,10 +14952,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "JULIA LAFAYETTE DE ALMEIDA BENTES"
+      "h": "CARLOTA MENEGHEL VILELA"
      },
      "oe": 47,
-     "n": 31
+     "n": 36
     },
     {
      "id": 14862,
@@ -14970,11 +14970,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "LUIZ EDUARDO REQUIAO STRUTZ",
-      "h": "BRENDA JMEN"
+      "c": "",
+      "h": "ANDRE NASCIMENTO XAVIER"
      },
      "oe": 49,
-     "n": 32
+     "n": 37
     },
     {
      "id": 14835,
@@ -15105,7 +15105,7 @@
      "oe": 46
     },
     {
-     "id": null,
+     "id": 14833,
      "numero": "19A",
      "nome": "1,10M",
      "desc": "1,10M - JCA - PMR - 1,10M - JCA/PMR",
@@ -15114,7 +15114,8 @@
      "hora": "14:00",
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 42
     },
     {
      "id": 14842,
@@ -15130,7 +15131,7 @@
      "oe": 39
     },
     {
-     "id": null,
+     "id": 14830,
      "numero": "19B",
      "nome": "1,10M",
      "desc": "1,10M - AMA/MA - 1,10M - AMA/MA",
@@ -15139,7 +15140,8 @@
      "hora": "16:00",
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 36
     },
     {
      "id": null,
@@ -15211,7 +15213,8 @@
      "hora": "09:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10330,
@@ -15261,7 +15264,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10309,
@@ -15349,8 +15353,7 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10307,
@@ -15381,8 +15384,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10322,
@@ -15489,7 +15491,7 @@
      "hora": "13:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
+     "linkResultado": true,
      "res": true,
      "v": {
       "c": "Jose Luiz G. D. C.",
@@ -15583,7 +15585,8 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 0
     },
     {
      "id": 10308,
