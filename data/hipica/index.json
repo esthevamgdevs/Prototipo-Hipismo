@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-04T02:01:04.695Z",
+ "atualizadoEm": "2026-12-04T08:01:23.285Z",
  "torneios": [
   {
    "id": 3404,
@@ -15321,7 +15321,13 @@
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
      "linkResultado": false,
-     "oe": 28
+     "res": true,
+     "v": {
+      "c": "KAUANY VITORIA ALVES DE LIMA",
+      "h": "HAVAIANO"
+     },
+     "oe": 28,
+     "n": 28
     },
     {
      "id": 10304,
@@ -15333,7 +15339,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 0
     },
     {
      "id": 10322,
@@ -15346,7 +15353,13 @@
      "pista": "Pista Weldon Nogueira (Areia)",
      "gp": false,
      "linkResultado": false,
-     "oe": 46
+     "res": true,
+     "v": {
+      "c": "BIANCA HAEGLER",
+      "h": "NANI R"
+     },
+     "oe": 46,
+     "n": 45
     },
     {
      "id": 10331,
@@ -15359,7 +15372,13 @@
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
      "linkResultado": false,
-     "oe": 14
+     "res": true,
+     "v": {
+      "c": "Michel Mascioli L.",
+      "h": "CASTOR FLORES (IA)"
+     },
+     "oe": 14,
+     "n": 14
     },
     {
      "id": 10324,
@@ -15372,7 +15391,13 @@
      "pista": "Pista Weldon Nogueira (Areia)",
      "gp": false,
      "linkResultado": false,
-     "oe": 48
+     "res": true,
+     "v": {
+      "c": "MANUELA MENDES GONCALVES MOTTA",
+      "h": "NONIX PULLMAN"
+     },
+     "oe": 48,
+     "n": 41
     },
     {
      "id": 10326,
@@ -15385,7 +15410,13 @@
      "pista": "Pista Weldon Nogueira (Areia)",
      "gp": false,
      "linkResultado": false,
-     "oe": 32
+     "res": true,
+     "v": {
+      "c": "Gustavo Salek L.",
+      "h": "THELMA JMEN"
+     },
+     "oe": 32,
+     "n": 29
     },
     {
      "id": 10310,
@@ -15398,7 +15429,13 @@
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
      "linkResultado": false,
-     "oe": 31
+     "res": true,
+     "v": {
+      "c": "LUCIO OSORIO",
+      "h": "MISS NABAB TRV (TE)"
+     },
+     "oe": 31,
+     "n": 31
     },
     {
      "id": 10313,
@@ -15411,7 +15448,13 @@
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
      "linkResultado": false,
-     "oe": 39
+     "res": true,
+     "v": {
+      "c": "Jose Luiz G. D. C.",
+      "h": "CASSIARA C JMEN (TE)"
+     },
+     "oe": 39,
+     "n": 36
     },
     {
      "id": 10316,
@@ -15424,7 +15467,13 @@
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
      "linkResultado": false,
-     "oe": 38
+     "res": true,
+     "v": {
+      "c": "TIAGO OLIVA SCHIETTI",
+      "h": "ARTHOS"
+     },
+     "oe": 38,
+     "n": 38
     },
     {
      "id": 10319,
@@ -15437,7 +15486,13 @@
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
      "linkResultado": false,
-     "oe": 26
+     "res": true,
+     "v": {
+      "c": "Isabela Ferruci B.",
+      "h": "NOBU PULLMAN (TE)"
+     },
+     "oe": 26,
+     "n": 23
     },
     {
      "id": 10321,
