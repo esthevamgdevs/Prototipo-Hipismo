@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-04T22:21:55.505Z",
+ "atualizadoEm": "2026-12-04T22:53:28.551Z",
  "torneios": [
   {
    "id": 3404,
@@ -15047,10 +15047,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "JULIANO LOUREIRO CARLOS"
+      "h": "FREDERICO DE JESUS MORETZSOHN"
      },
      "oe": 76,
-     "n": 45
+     "n": 51
     },
     {
      "id": 14851,
@@ -15377,8 +15377,7 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10307,
@@ -15409,8 +15408,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10322,
