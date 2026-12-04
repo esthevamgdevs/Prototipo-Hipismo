@@ -14780,8 +14780,8 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "",
-      "h": "IVO ROZA FILHO"
+      "c": "LUIS GUSTAVO GODINHO",
+      "h": "HPH CHACCO STAR TRV (TE)"
      },
      "oe": 48,
      "n": 27
@@ -14974,7 +14974,7 @@
       "h": "BRENDA JMEN"
      },
      "oe": 49,
-     "n": 42
+     "n": 47
     },
     {
      "id": 14835,
@@ -14987,7 +14987,13 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": true,
-     "oe": 46
+     "oe": 46,
+     "res": true,
+     "n": 1,
+     "v": {
+      "c": "",
+      "h": "JANICE AMBROSIO MERZVINSKAS"
+     }
     },
     {
      "id": 14864,
@@ -15013,7 +15019,7 @@
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
      "linkResultado": false,
-     "oe": 18
+     "oe": 17
     },
     {
      "id": 14847,
