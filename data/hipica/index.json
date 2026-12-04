@@ -15027,8 +15027,8 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "CHARLIE BAYS",
-      "h": "KANNANTHUS JMEN (TE)"
+      "c": "PEDRO HENRIQUE ARANTES TAVORA DE MATOS",
+      "h": "RBR CATOP (IA)"
      },
      "oe": 17,
      "n": 17
@@ -15046,11 +15046,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "",
-      "h": "SOPHIA MASCIOLI LIDDLE"
+      "c": "FELIPE JUARES DE LIMA",
+      "h": "ARINESS FLORES (TE)"
      },
      "oe": 76,
-     "n": 20
+     "n": 25
     },
     {
      "id": 14851,
@@ -15408,7 +15408,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10322,
