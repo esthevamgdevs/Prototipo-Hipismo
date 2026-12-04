@@ -14911,7 +14911,13 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": false,
-     "oe": 42
+     "oe": 42,
+     "res": true,
+     "n": 3,
+     "v": {
+      "c": "",
+      "h": "MANOELA MULLER MICHAELIS"
+     }
     },
     {
      "id": 14860,
@@ -14926,10 +14932,10 @@
      "linkResultado": false,
      "oe": 37,
      "res": true,
-     "n": 1,
+     "n": 4,
      "v": {
       "c": "",
-      "h": "KITARO FIORAVANTE BALDAIA"
+      "h": "PIERO MASSENZI NUNES"
      }
     },
     {
@@ -14943,7 +14949,7 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": false,
-     "oe": 44
+     "oe": 46
     },
     {
      "id": 14862,
@@ -15327,7 +15333,8 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10307,
@@ -15358,7 +15365,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 0
     },
     {
      "id": 10322,
