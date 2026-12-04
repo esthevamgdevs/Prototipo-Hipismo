@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-04T18:52:34.845Z",
+ "atualizadoEm": "2026-12-04T19:33:19.973Z",
  "torneios": [
   {
    "id": 3404,
@@ -14989,11 +14989,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "",
-      "h": "FELIPE DI BIASE MONTEIRO VALENTE"
+      "c": "ARIE CARNEIRO",
+      "h": "SAN PLA VIGO XANGO (IA)"
      },
      "oe": 46,
-     "n": 40
+     "n": 45
     },
     {
      "id": 14864,
@@ -15005,14 +15005,14 @@
      "hora": "16:00",
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": false,
-     "oe": 33,
+     "linkResultado": true,
      "res": true,
-     "n": 10,
      "v": {
-      "c": "JOSE ROBERTO REYNOSO FERNANDEZ FILHO",
-      "h": "MERANO JMEN I (TE)"
-     }
+      "c": "",
+      "h": "ADIR DIAS DE ABREU JUNIOR"
+     },
+     "oe": 33,
+     "n": 17
     },
     {
      "id": 14866,
@@ -15638,7 +15638,7 @@
      "linkResultado": false
     },
     {
-     "id": null,
+     "id": 10323,
      "numero": "26",
      "nome": "PRE INIC",
      "desc": "0,40M - PRE INIC",
@@ -15647,7 +15647,8 @@
      "hora": "10:30",
      "pista": "Pista Weldon Nogueira (Areia)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 47
     },
     {
      "id": null,
