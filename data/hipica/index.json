@@ -15008,11 +15008,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "",
-      "h": "JOSE LUIZ GUIMARAES DE CARVALHO"
+      "c": "RAFAEL MIRANDA",
+      "h": "ARGENTINA DAS UMBURANAS (TE)"
      },
      "oe": 33,
-     "n": 31
+     "n": 30
     },
     {
      "id": 14866,
@@ -15027,8 +15027,8 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "",
-      "h": "GUILHERME DUTRA FORONI"
+      "c": "CHARLIE BAYS",
+      "h": "KANNANTHUS JMEN (TE)"
      },
      "oe": 17,
      "n": 17
@@ -15047,10 +15047,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "GABRIELLA MIGUEL"
+      "h": "FELIPE JUARES DE LIMA"
      },
      "oe": 76,
-     "n": 5
+     "n": 10
     },
     {
      "id": 14851,
@@ -15408,7 +15408,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10322,
@@ -15636,7 +15637,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 0
     },
     {
      "id": 10320,
