@@ -14989,11 +14989,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "ARIE CARNEIRO",
-      "h": "SAN PLA VIGO XANGO (IA)"
+      "c": "",
+      "h": "ADRIANO GONCALVES DE ABREU"
      },
      "oe": 46,
-     "n": 26
+     "n": 30
     },
     {
      "id": 14864,
@@ -15006,7 +15006,13 @@
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
      "linkResultado": false,
-     "oe": 33
+     "oe": 33,
+     "res": true,
+     "n": 1,
+     "v": {
+      "c": "",
+      "h": "JOSE ROBERTO REYNOSO FERNANDEZ FILHO"
+     }
     },
     {
      "id": 14866,
