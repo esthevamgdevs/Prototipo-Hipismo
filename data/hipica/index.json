@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-04T15:52:28.739Z",
+ "atualizadoEm": "2026-12-04T16:32:44.179Z",
  "torneios": [
   {
    "id": 3404,
@@ -14948,14 +14948,14 @@
      "hora": "13:00",
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
-     "linkResultado": false,
-     "oe": 47,
+     "linkResultado": true,
      "res": true,
-     "n": 11,
      "v": {
       "c": "",
-      "h": "RAPHAEL MONTESANO MARI"
-     }
+      "h": "JULIA NASCIMENTO SENNA DE LIMA"
+     },
+     "oe": 47,
+     "n": 16
     },
     {
      "id": 14862,
@@ -14967,14 +14967,14 @@
      "hora": "13:00",
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": false,
-     "oe": 49,
+     "linkResultado": true,
      "res": true,
-     "n": 12,
      "v": {
-      "c": "GUILHERME DUTRA FORONI",
-      "h": "LA CUCARACHA FLORES (TE)"
-     }
+      "c": "",
+      "h": "MAIQUE WILLIAN VENANCIO"
+     },
+     "oe": 49,
+     "n": 18
     },
     {
      "id": 14835,
@@ -14987,7 +14987,7 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": false,
-     "oe": 43
+     "oe": 46
     },
     {
      "id": 14864,
@@ -15026,10 +15026,10 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": false,
-     "oe": 76
+     "oe": 75
     },
     {
-     "id": null,
+     "id": 14851,
      "numero": "18A",
      "nome": "1,00M",
      "desc": "1,00M - MMR - 1,00M - MMR",
@@ -15038,10 +15038,11 @@
      "hora": "08:30",
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 12
     },
     {
-     "id": null,
+     "id": 14853,
      "numero": "18B",
      "nome": "1,00M",
      "desc": "1,00M - JCB - 1,00M - JCB",
@@ -15050,7 +15051,8 @@
      "hora": null,
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 18
     },
     {
      "id": null,
@@ -15077,7 +15079,7 @@
      "linkResultado": false
     },
     {
-     "id": null,
+     "id": 14849,
      "numero": "18C",
      "nome": "AMB-MB",
      "desc": "1,00M - AMB-MB - 1,00M - AMB/MB",
@@ -15086,7 +15088,8 @@
      "hora": "11:30",
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 41
     },
     {
      "id": 14844,
@@ -15467,7 +15470,7 @@
      "hora": "13:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
+     "linkResultado": true,
      "res": true,
      "v": {
       "c": "LUCIO OSORIO",
@@ -15583,7 +15586,7 @@
      "linkResultado": false
     },
     {
-     "id": null,
+     "id": 10308,
      "numero": "23",
      "nome": "1,00M",
      "desc": "1,00M - AMB/MB",
@@ -15592,7 +15595,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 13
     },
     {
      "id": 10305,
@@ -15667,7 +15671,7 @@
      "linkResultado": false
     },
     {
-     "id": null,
+     "id": 10332,
      "numero": "23A",
      "nome": "1,00M",
      "desc": "1,00M - JCB",
@@ -15676,7 +15680,8 @@
      "hora": "14:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 15
     }
    ],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3352"
