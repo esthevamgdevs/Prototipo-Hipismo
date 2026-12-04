@@ -15044,7 +15044,13 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": false,
-     "oe": 76
+     "oe": 76,
+     "res": true,
+     "n": 1,
+     "v": {
+      "c": "",
+      "h": "KENDALL GABRIEL TEIXEIRA DE MOURA"
+     }
     },
     {
      "id": 14851,
