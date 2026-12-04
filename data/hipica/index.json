@@ -15046,11 +15046,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "RAFAEL MIRANDA",
-      "h": "KANNADIA REC DAS UMBURANAS (IA)"
+      "c": "",
+      "h": "JOAO COBBET STAEL MARKUN"
      },
      "oe": 76,
-     "n": 51
+     "n": 56
     },
     {
      "id": 14851,
@@ -15408,7 +15408,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10322,
