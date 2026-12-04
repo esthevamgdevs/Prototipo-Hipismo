@@ -15027,11 +15027,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "CHARLIE BAYS",
-      "h": "KANNANTHUS JMEN (TE)"
+      "c": "",
+      "h": "GUILHERME DUTRA FORONI"
      },
      "oe": 17,
-     "n": 11
+     "n": 17
     },
     {
      "id": 14847,
@@ -15405,7 +15405,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10322,
