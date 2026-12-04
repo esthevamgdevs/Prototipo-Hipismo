@@ -15047,10 +15047,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "JOAO COBBET STAEL MARKUN"
+      "h": "THEO SEEBACHER BRANCO JORDAO"
      },
      "oe": 76,
-     "n": 56
+     "n": 60
     },
     {
      "id": 14851,
@@ -15239,7 +15239,8 @@
      "hora": "09:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10330,
@@ -15289,7 +15290,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10309,
@@ -15377,7 +15379,8 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10307,
@@ -15612,7 +15615,8 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 0
     },
     {
      "id": 10308,
