@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-05T18:22:08.435Z",
+ "atualizadoEm": "2026-12-05T19:02:13.426Z",
  "torneios": [
   {
    "id": 3404,
@@ -15199,10 +15199,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "RICARDO BASTOS CARVALHO"
+      "h": "ALESSANDRA PANETTO MARQUES"
      },
      "oe": 40,
-     "n": 18
+     "n": 22
     },
     {
      "id": 14830,
@@ -15680,8 +15680,7 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10308,
@@ -15712,8 +15711,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10320,
