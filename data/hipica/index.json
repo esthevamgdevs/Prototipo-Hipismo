@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-05T03:03:48.622Z",
+ "atualizadoEm": "2026-12-05T09:06:03.354Z",
  "torneios": [
   {
    "id": 3404,
@@ -15239,8 +15239,7 @@
      "hora": "09:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10330,
@@ -15290,8 +15289,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10309,
@@ -15577,7 +15575,13 @@
      "pista": "Pista Weldon Nogueira (Areia)",
      "gp": false,
      "linkResultado": false,
-     "oe": 27
+     "res": true,
+     "v": {
+      "c": "Clara Gomes D. A.",
+      "h": "FREESTYLE M"
+     },
+     "oe": 27,
+     "n": 22
     },
     {
      "id": 10311,
@@ -15590,7 +15594,13 @@
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
      "linkResultado": false,
-     "oe": 31
+     "res": true,
+     "v": {
+      "c": "LUCIO OSORIO",
+      "h": "MISS NABAB TRV (TE)"
+     },
+     "oe": 31,
+     "n": 31
     },
     {
      "id": 10314,
@@ -15603,7 +15613,13 @@
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
      "linkResultado": false,
-     "oe": 23
+     "res": true,
+     "v": {
+      "c": "Victor Consortti E.",
+      "h": "FANTASY HR (IA)"
+     },
+     "oe": 23,
+     "n": 23
     },
     {
      "id": 10302,
@@ -15629,7 +15645,13 @@
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
      "linkResultado": false,
-     "oe": 13
+     "res": true,
+     "v": {
+      "c": "MARIANA SHIDA PARRA",
+      "h": "JOEY SL"
+     },
+     "oe": 13,
+     "n": 13
     },
     {
      "id": 10305,
@@ -15641,7 +15663,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 0
     },
     {
      "id": 10320,
@@ -15654,7 +15677,13 @@
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
      "linkResultado": false,
-     "oe": 27
+     "res": true,
+     "v": {
+      "c": "Anna Katharina L. B.",
+      "h": "SENNA KM"
+     },
+     "oe": 27,
+     "n": 24
     },
     {
      "id": 10323,
@@ -15667,7 +15696,13 @@
      "pista": "Pista Weldon Nogueira (Areia)",
      "gp": false,
      "linkResultado": false,
-     "oe": 47
+     "res": true,
+     "v": {
+      "c": "PAULA DE OLIVEIRA CAIXETA",
+      "h": "XAVALL DAS CATARATAS (IA)"
+     },
+     "oe": 47,
+     "n": 44
     },
     {
      "id": 10317,
@@ -15680,7 +15715,13 @@
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
      "linkResultado": false,
-     "oe": 36
+     "res": true,
+     "v": {
+      "c": "RODRIGO LAURINO DE ARAUJO",
+      "h": "CABANNUS JMEN (TE)"
+     },
+     "oe": 36,
+     "n": 35
     },
     {
      "id": 10325,
@@ -15693,7 +15734,13 @@
      "pista": "Pista Weldon Nogueira (Areia)",
      "gp": false,
      "linkResultado": false,
-     "oe": 31
+     "res": true,
+     "v": {
+      "c": "Amalia Garcia B.",
+      "h": "ELEGANCE CEQUIPEL (IA)"
+     },
+     "oe": 31,
+     "n": 29
     },
     {
      "id": 10327,
@@ -15706,7 +15753,13 @@
      "pista": "Pista Weldon Nogueira (Areia)",
      "gp": false,
      "linkResultado": false,
-     "oe": 32
+     "res": true,
+     "v": {
+      "c": "Amalia Garcia B.",
+      "h": "ELEGANCE CEQUIPEL (IA)"
+     },
+     "oe": 32,
+     "n": 25
     },
     {
      "id": 10332,
@@ -15719,7 +15772,13 @@
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
      "linkResultado": false,
-     "oe": 15
+     "res": true,
+     "v": {
+      "c": "Julia Marostica S.",
+      "h": "GINA DA DOM BOSCO"
+     },
+     "oe": 15,
+     "n": 14
     }
    ],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3352"
