@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-05T14:03:44.916Z",
+ "atualizadoEm": "2026-12-05T14:32:22.804Z",
  "torneios": [
   {
    "id": 3404,
@@ -15122,10 +15122,10 @@
      "linkResultado": false,
      "oe": 45,
      "res": true,
-     "n": 4,
+     "n": 10,
      "v": {
       "c": "",
-      "h": "RODRIGO LAURINO DE ARAUJO"
+      "h": "BIANCA HAEGLER"
      }
     },
     {
@@ -15700,7 +15700,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
+     "linkResultado": false,
      "res": true,
      "v": {
       "c": "Anna Katharina L. B.",
