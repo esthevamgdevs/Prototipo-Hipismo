@@ -15218,10 +15218,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "ANA PAULA CASELANI MATTE"
+      "h": "AMANDA PRADO BONTEMPO"
      },
      "oe": 36,
-     "n": 8
+     "n": 15
     },
     {
      "id": 14848,
@@ -15686,7 +15686,8 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10308,
@@ -15717,7 +15718,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10320,
