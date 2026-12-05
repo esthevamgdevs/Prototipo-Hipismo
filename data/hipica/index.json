@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-05T20:38:15.241Z",
+ "atualizadoEm": "2026-12-05T21:12:01.984Z",
  "torneios": [
   {
    "id": 3404,
@@ -15233,14 +15233,14 @@
      "hora": "18:00",
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": true,
-     "linkResultado": false,
-     "oe": 49,
+     "linkResultado": true,
      "res": true,
-     "n": 1,
      "v": {
       "c": "",
-      "h": "ANDREA GUZZO MUNIZ FERREIRA"
-     }
+      "h": "JOSE LUIZ GUIMARAES DE CARVALHO"
+     },
+     "oe": 49,
+     "n": 5
     },
     {
      "id": 14852,
@@ -15288,7 +15288,7 @@
    "nome": "2A. COPA LEÃO DO NORTE",
    "modalidade": "SALTO",
    "local": "CAXANGA GOLF & COUNTRY CLUB",
-   "status": "Torneio em Andamento",
+   "status": "Inscrições Encerradas",
    "inicio": "2026-12-03",
    "fim": "2026-12-06",
    "provas": [
