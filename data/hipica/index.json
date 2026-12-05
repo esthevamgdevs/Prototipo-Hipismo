@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-05T15:43:07.289Z",
+ "atualizadoEm": "2026-12-05T16:42:22.478Z",
  "torneios": [
   {
    "id": 3404,
@@ -15157,14 +15157,14 @@
      "hora": "13:00",
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
-     "linkResultado": false,
-     "oe": 46,
+     "linkResultado": true,
      "res": true,
-     "n": 3,
      "v": {
       "c": "",
-      "h": "MANUELA RIBEIRO"
-     }
+      "h": "GIOVANNA VALLIAS"
+     },
+     "oe": 46,
+     "n": 7
     },
     {
      "id": 14833,
