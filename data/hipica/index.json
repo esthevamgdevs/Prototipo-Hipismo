@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-05T19:02:13.426Z",
+ "atualizadoEm": "2026-12-05T19:43:54.943Z",
  "torneios": [
   {
    "id": 3404,
@@ -15199,10 +15199,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "SHANNA HARROUCHE GARCIA"
+      "h": "RIMANTAS SIPAS"
      },
      "oe": 40,
-     "n": 33
+     "n": 39
     },
     {
      "id": 14830,
@@ -15214,8 +15214,14 @@
      "hora": "16:00",
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": false,
-     "oe": 36
+     "linkResultado": true,
+     "res": true,
+     "v": {
+      "c": "",
+      "h": "SERGIO AZEVEDO CUNHA"
+     },
+     "oe": 36,
+     "n": 4
     },
     {
      "id": 14848,
@@ -15680,8 +15686,7 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10308,
@@ -15712,8 +15717,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10320,
