@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-05T15:21:58.331Z",
+ "atualizadoEm": "2026-12-05T15:43:07.289Z",
  "torneios": [
   {
    "id": 3404,
@@ -15123,10 +15123,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "KARINA HARBICH JOHANNPETER"
+      "h": "LUIS RENATO FLORA"
      },
      "oe": 45,
-     "n": 36
+     "n": 41
     },
     {
      "id": 14849,
@@ -15141,11 +15141,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "",
-      "h": "JULIANA BACCELLI"
+      "c": "PAULA PASTORE",
+      "h": "VALENTINA DO REFUGIO"
      },
      "oe": 39,
-     "n": 37
+     "n": 39
     },
     {
      "id": 14844,
@@ -15158,7 +15158,7 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": false,
-     "oe": 45
+     "oe": 46
     },
     {
      "id": 14833,
@@ -15184,7 +15184,7 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": false,
-     "oe": 39
+     "oe": 40
     },
     {
      "id": 14830,
@@ -15410,8 +15410,7 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10307,
@@ -15442,8 +15441,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10322,
@@ -15766,7 +15764,7 @@
      "hora": "12:30",
      "pista": "Pista Weldon Nogueira (Areia)",
      "gp": false,
-     "linkResultado": false,
+     "linkResultado": true,
      "res": true,
      "v": {
       "c": "Amalia Garcia B.",
