@@ -15234,7 +15234,13 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": true,
      "linkResultado": false,
-     "oe": 49
+     "oe": 49,
+     "res": true,
+     "n": 1,
+     "v": {
+      "c": "",
+      "h": "ANDREA GUZZO MUNIZ FERREIRA"
+     }
     },
     {
      "id": 14852,
