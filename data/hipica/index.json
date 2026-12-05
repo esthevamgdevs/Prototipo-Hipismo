@@ -15120,7 +15120,13 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": false,
-     "oe": 45
+     "oe": 45,
+     "res": true,
+     "n": 4,
+     "v": {
+      "c": "",
+      "h": "RODRIGO LAURINO DE ARAUJO"
+     }
     },
     {
      "id": 14849,
