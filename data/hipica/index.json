@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-05T16:53:00.932Z",
+ "atualizadoEm": "2026-12-05T17:13:14.777Z",
  "torneios": [
   {
    "id": 3404,
@@ -15160,11 +15160,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "",
-      "h": "ISADORA PASTORE RESENDE VILELA"
+      "c": "Ana Livia A.",
+      "h": "CALLOUETTE BR"
      },
      "oe": 46,
-     "n": 19
+     "n": 22
     },
     {
      "id": 14833,
@@ -15176,8 +15176,14 @@
      "hora": "14:00",
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": false,
-     "oe": 41
+     "linkResultado": true,
+     "res": true,
+     "v": {
+      "c": "",
+      "h": "KADU GALTER ABICAIR"
+     },
+     "oe": 41,
+     "n": 7
     },
     {
      "id": 14842,
@@ -15668,8 +15674,7 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10308,
@@ -15700,8 +15705,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
-     "oe": 0
+     "linkResultado": false
     },
     {
      "id": 10320,
