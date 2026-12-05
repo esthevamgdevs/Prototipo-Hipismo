@@ -15160,8 +15160,8 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "",
-      "h": "SOFIA TIBERIO PARIZOTTO"
+      "c": "Theo Seebacher B. J.",
+      "h": "SHAKIRA VD OUDEVELDHOEVE"
      },
      "oe": 46,
      "n": 41
@@ -15183,7 +15183,7 @@
       "h": "XAREU DAS CATARATAS"
      },
      "oe": 41,
-     "n": 29
+     "n": 35
     },
     {
      "id": 14842,
@@ -15674,7 +15674,8 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10308,
@@ -15705,7 +15706,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 0
     },
     {
      "id": 10320,
