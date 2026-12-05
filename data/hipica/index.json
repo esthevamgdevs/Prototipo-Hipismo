@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-05T14:42:04.096Z",
+ "atualizadoEm": "2026-12-05T15:04:41.452Z",
  "torneios": [
   {
    "id": 3404,
@@ -15123,10 +15123,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "EDUARDO ELIAS"
+      "h": "DAVID RITTNER GREGORI"
      },
      "oe": 45,
-     "n": 20
+     "n": 24
     },
     {
      "id": 14849,
@@ -15142,10 +15142,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "ROBERT JAMES MC KINNON"
+      "h": "BEATRIZ BIER JOHANNPETER"
      },
      "oe": 39,
-     "n": 12
+     "n": 19
     },
     {
      "id": 14844,
@@ -15707,7 +15707,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
+     "linkResultado": true,
      "res": true,
      "v": {
       "c": "Anna Katharina L. B.",
