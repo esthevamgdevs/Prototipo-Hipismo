@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-05T17:42:27.488Z",
+ "atualizadoEm": "2026-12-05T18:22:08.435Z",
  "torneios": [
   {
    "id": 3404,
@@ -15195,8 +15195,14 @@
      "hora": "15:00",
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
-     "linkResultado": false,
-     "oe": 40
+     "linkResultado": true,
+     "res": true,
+     "v": {
+      "c": "",
+      "h": "RENATA AFONSO SCAFURO"
+     },
+     "oe": 40,
+     "n": 2
     },
     {
      "id": 14830,
@@ -15422,8 +15428,7 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10307,
@@ -15454,8 +15459,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10322,
@@ -15676,8 +15680,7 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10308,
@@ -15689,7 +15692,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
+     "linkResultado": true,
      "res": true,
      "v": {
       "c": "MARIANA SHIDA PARRA",
@@ -15708,8 +15711,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10320,
@@ -15816,7 +15818,7 @@
      "hora": "14:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
+     "linkResultado": true,
      "res": true,
      "v": {
       "c": "Julia Marostica S.",
