@@ -15158,7 +15158,13 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": false,
-     "oe": 46
+     "oe": 46,
+     "res": true,
+     "n": 3,
+     "v": {
+      "c": "",
+      "h": "MANUELA RIBEIRO"
+     }
     },
     {
      "id": 14833,
