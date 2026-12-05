@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-05T00:11:29.520Z",
+ "atualizadoEm": "2026-12-05T01:22:14.695Z",
  "torneios": [
   {
    "id": 3404,
@@ -15046,11 +15046,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "",
-      "h": "CICERO FAUSTINO BARROS"
+      "c": "3° SGT PASSAMANI",
+      "h": "JUST IN LOVE POLANA"
      },
      "oe": 76,
-     "n": 74
+     "n": 73
     },
     {
      "id": 14851,
@@ -15377,7 +15377,8 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10307,
@@ -15408,7 +15409,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10322,
@@ -15636,7 +15638,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 0
     },
     {
      "id": 10320,
