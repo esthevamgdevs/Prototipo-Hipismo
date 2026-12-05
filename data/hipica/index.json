@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-05T12:11:11.956Z",
+ "atualizadoEm": "2026-12-05T12:42:07.412Z",
  "torneios": [
   {
    "id": 3404,
@@ -15104,10 +15104,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "SOFIA JUNQUEIRA RIBEIRO DE MENDONÇA"
+      "h": "MARIA FERNANDA WARMLING SUCUPIRA"
      },
      "oe": 45,
-     "n": 16
+     "n": 22
     },
     {
      "id": 14836,
@@ -15395,8 +15395,7 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10307,
@@ -15427,8 +15426,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10322,
@@ -15592,7 +15590,7 @@
      "hora": "09:00",
      "pista": "Pista Weldon Nogueira (Areia)",
      "gp": false,
-     "linkResultado": false,
+     "linkResultado": true,
      "res": true,
      "v": {
       "c": "Clara Gomes D. A.",
@@ -15630,7 +15628,7 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
+     "linkResultado": true,
      "res": true,
      "v": {
       "c": "Victor Consortti E.",
@@ -15649,7 +15647,8 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 0
     },
     {
      "id": 10308,
@@ -15680,7 +15679,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 0
     },
     {
      "id": 10320,
