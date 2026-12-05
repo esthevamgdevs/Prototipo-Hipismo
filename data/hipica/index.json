@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-05T13:21:51.562Z",
+ "atualizadoEm": "2026-12-05T13:52:42.682Z",
  "torneios": [
   {
    "id": 3404,
@@ -15120,7 +15120,7 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": false,
-     "oe": 47
+     "oe": 45
     },
     {
      "id": 14849,
@@ -15146,7 +15146,7 @@
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
      "linkResultado": false,
-     "oe": 46
+     "oe": 45
     },
     {
      "id": 14833,
@@ -15693,7 +15693,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
+     "linkResultado": true,
      "res": true,
      "v": {
       "c": "Anna Katharina L. B.",
@@ -15731,7 +15731,7 @@
      "hora": "12:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
+     "linkResultado": true,
      "res": true,
      "v": {
       "c": "RODRIGO LAURINO DE ARAUJO",
