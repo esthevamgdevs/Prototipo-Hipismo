@@ -15161,10 +15161,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "VICTORIA PIZZONIA SIMOES SILVA"
+      "h": "ANA TERESA GONCALVES COUTINHO"
      },
      "oe": 46,
-     "n": 24
+     "n": 30
     },
     {
      "id": 14833,
@@ -15180,10 +15180,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "JULIA DIENER FREIRE"
+      "h": "LUIZA TOURINHO CAMARGO"
      },
      "oe": 41,
-     "n": 13
+     "n": 18
     },
     {
      "id": 14842,
@@ -15674,7 +15674,8 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10308,
@@ -15705,7 +15706,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 0
     },
     {
      "id": 10320,
