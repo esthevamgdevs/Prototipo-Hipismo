@@ -15063,7 +15063,13 @@
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
      "linkResultado": false,
-     "oe": 12
+     "oe": 12,
+     "res": true,
+     "n": 6,
+     "v": {
+      "c": "",
+      "h": "THEO BACCELLI FORESTO"
+     }
     },
     {
      "id": 14853,
