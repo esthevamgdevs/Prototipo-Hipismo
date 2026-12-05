@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-05T11:11:39.724Z",
+ "atualizadoEm": "2026-12-05T11:51:36.242Z",
  "torneios": [
   {
    "id": 3404,
@@ -15065,10 +15065,10 @@
      "linkResultado": false,
      "oe": 12,
      "res": true,
-     "n": 6,
+     "n": 11,
      "v": {
       "c": "",
-      "h": "THEO BACCELLI FORESTO"
+      "h": "SARAH PEPINO DONATO"
      }
     },
     {
@@ -15597,7 +15597,7 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
+     "linkResultado": true,
      "res": true,
      "v": {
       "c": "LUCIO OSORIO",
@@ -15635,8 +15635,7 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
-     "oe": 0
+     "linkResultado": false
     },
     {
      "id": 10308,
@@ -15667,8 +15666,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
-     "oe": 0
+     "linkResultado": false
     },
     {
      "id": 10320,
