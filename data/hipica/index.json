@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-05T01:22:14.695Z",
+ "atualizadoEm": "2026-12-05T03:03:48.622Z",
  "torneios": [
   {
    "id": 3404,
@@ -15115,7 +15115,7 @@
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
      "linkResultado": false,
-     "oe": 40
+     "oe": 39
     },
     {
      "id": 14844,
@@ -15141,7 +15141,7 @@
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
      "linkResultado": false,
-     "oe": 42
+     "oe": 41
     },
     {
      "id": 14842,
@@ -15239,7 +15239,8 @@
      "hora": "09:30",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10330,
@@ -15289,7 +15290,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10309,
@@ -15613,7 +15615,8 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 0
     },
     {
      "id": 10308,
@@ -15638,8 +15641,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": false,
-     "oe": 0
+     "linkResultado": false
     },
     {
      "id": 10320,
