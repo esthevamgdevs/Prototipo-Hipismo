@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-05T14:32:22.804Z",
+ "atualizadoEm": "2026-12-05T14:42:04.096Z",
  "torneios": [
   {
    "id": 3404,
@@ -15119,14 +15119,14 @@
      "hora": "11:00",
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": false,
-     "linkResultado": false,
-     "oe": 45,
+     "linkResultado": true,
      "res": true,
-     "n": 10,
      "v": {
       "c": "",
-      "h": "BIANCA HAEGLER"
-     }
+      "h": "JANICE AMBROSIO MERZVINSKAS"
+     },
+     "oe": 45,
+     "n": 15
     },
     {
      "id": 14849,
@@ -15138,8 +15138,14 @@
      "hora": "11:30",
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": false,
-     "oe": 39
+     "linkResultado": true,
+     "res": true,
+     "v": {
+      "c": "",
+      "h": "BERNARDO DE VASCONCELLOS MOREIRA"
+     },
+     "oe": 39,
+     "n": 7
     },
     {
      "id": 14844,
@@ -15194,7 +15200,7 @@
      "oe": 36
     },
     {
-     "id": null,
+     "id": 14848,
      "numero": "17",
      "nome": "GRANDE PREMIO",
      "desc": "1,50M - GRANDE PREMIO - 1,50M - SRT/U25",
@@ -15203,7 +15209,8 @@
      "hora": "18:00",
      "pista": "AREIA - Eduardo de Moraes Dantas",
      "gp": true,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 49
     },
     {
      "id": 14852,
