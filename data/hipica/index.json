@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-06T13:22:02.250Z",
+ "atualizadoEm": "2026-12-06T14:41:02.642Z",
  "torneios": [
   {
    "id": 3404,
@@ -15290,8 +15290,14 @@
      "hora": "11:30",
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": false,
-     "oe": 40
+     "linkResultado": true,
+     "res": true,
+     "v": {
+      "c": "",
+      "h": "JULIANA BACCELLI"
+     },
+     "oe": 40,
+     "n": 6
     }
    ],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3499"
