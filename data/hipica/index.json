@@ -15293,11 +15293,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "DANIELA RIBEIRO",
-      "h": "UEGOND XANGO"
+      "c": "",
+      "h": "CLAUDIO ALGRANTI"
      },
      "oe": 40,
-     "n": 16
+     "n": 18
     }
    ],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3499"
@@ -15711,7 +15711,8 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10308,
@@ -15742,7 +15743,8 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true
+     "linkResultado": true,
+     "oe": 0
     },
     {
      "id": 10320,
