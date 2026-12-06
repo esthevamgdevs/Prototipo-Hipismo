@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-06T12:41:05.751Z",
+ "atualizadoEm": "2026-12-06T13:22:02.250Z",
  "torneios": [
   {
    "id": 3404,
@@ -15271,7 +15271,7 @@
      "hora": null,
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": false,
+     "linkResultado": true,
      "res": true,
      "v": {
       "c": "Clara Calixtro B.",
