@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-05T22:24:18.824Z",
+ "atualizadoEm": "2026-12-06T00:12:04.378Z",
  "torneios": [
   {
    "id": 3404,
@@ -15269,7 +15269,7 @@
      "oe": 21
     },
     {
-     "id": null,
+     "id": 14850,
      "numero": "20C",
      "nome": "AMB-MB",
      "desc": "1,00M - AMB-MB - 1,00M - AMB/MB",
@@ -15278,7 +15278,8 @@
      "hora": "11:30",
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 40
     }
    ],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3499"
@@ -15692,8 +15693,7 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10308,
@@ -15724,8 +15724,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10320,
