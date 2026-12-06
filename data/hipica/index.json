@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-06T12:10:42.127Z",
+ "atualizadoEm": "2026-12-06T12:41:05.751Z",
  "torneios": [
   {
    "id": 3404,
@@ -15271,14 +15271,14 @@
      "hora": null,
      "pista": "AREIA - Nelson Pessoa Filho (Neco)",
      "gp": false,
-     "linkResultado": true,
+     "linkResultado": false,
      "res": true,
      "v": {
-      "c": "",
-      "h": "GIOVANA VENDRAMI SCHINCARIOL"
+      "c": "Clara Calixtro B.",
+      "h": "DOBLE A"
      },
      "oe": 21,
-     "n": 16
+     "n": 18
     },
     {
      "id": 14850,
