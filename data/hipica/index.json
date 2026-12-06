@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-06T15:21:19.041Z",
+ "atualizadoEm": "2026-12-06T16:03:02.157Z",
  "torneios": [
   {
    "id": 3404,
@@ -14687,7 +14687,7 @@
    "nome": "CSN4* JHSF 11º TOP RIDERS - 2026",
    "modalidade": "SALTO",
    "local": "SOCIEDADE HIPICA PAULISTA",
-   "status": "Torneio em Andamento",
+   "status": "Torneio Concluído",
    "inicio": "2026-12-02",
    "fim": "2026-12-06",
    "provas": [
@@ -15293,11 +15293,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "",
-      "h": "THIAGO ROSEIRA AGUIRRE"
+      "c": "BERNARDO SANCHEZ AGAPITO DA VEIGA",
+      "h": "GAMA CAPOEIRA"
      },
      "oe": 40,
-     "n": 35
+     "n": 36
     }
    ],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3499"
