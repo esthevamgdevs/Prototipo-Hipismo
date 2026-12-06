@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-06T14:41:02.642Z",
+ "atualizadoEm": "2026-12-06T15:21:19.041Z",
  "torneios": [
   {
    "id": 3404,
@@ -15294,10 +15294,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "CLAUDIO ALGRANTI"
+      "h": "BEATRIZ BUENO DE MORAES GOMES DE SA"
      },
      "oe": 40,
-     "n": 18
+     "n": 20
     }
    ],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3499"
@@ -15711,8 +15711,7 @@
      "hora": "10:00",
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10308,
@@ -15743,8 +15742,7 @@
      "hora": null,
      "pista": "Pista Alberto Viana (Grama)",
      "gp": false,
-     "linkResultado": true,
-     "oe": 0
+     "linkResultado": true
     },
     {
      "id": 10320,
