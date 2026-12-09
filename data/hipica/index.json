@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-09T21:00:45.367Z",
+ "atualizadoEm": "2026-12-09T21:10:11.332Z",
  "torneios": [
   {
    "id": 3404,
@@ -9766,7 +9766,7 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "MARIA EDUARDA RAMOS MIRANDA CASTELLO BRANCO DE ARAUJO",
+      "c": "Maria Eduarda R. M. C. B. D. A.",
       "h": "COCTELIN Z"
      },
      "oe": 122
@@ -9802,7 +9802,7 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "LUANA WERLICH CATTO",
+      "c": "Luana Werlich C.",
       "h": "CHARMEUR C JMEN (TE)"
      },
      "oe": 60
@@ -15882,7 +15882,7 @@
    "fim": "2026-12-13",
    "provas": [
     {
-     "id": null,
+     "id": 14942,
      "numero": "01",
      "nome": "1,10M",
      "desc": "1,10M - AMA / JCA / MA / PMR - 1,10M - AMA/JCA/MA/PMR",
@@ -15891,10 +15891,11 @@
      "hora": "08:30",
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 73
     },
     {
-     "id": null,
+     "id": 14948,
      "numero": "02",
      "nome": "1,20M",
      "desc": "1,20M - PRÓ - 1,20M - SR",
@@ -15906,7 +15907,7 @@
      "linkResultado": false
     },
     {
-     "id": null,
+     "id": 14950,
      "numero": "03",
      "nome": "1,30M",
      "desc": "1,30M - AMT / JCT / JR / MT / PJR - PRÓ - 1,30M - AMT/JCT/JR/MT/PJR/SR",
@@ -15915,10 +15916,11 @@
      "hora": "14:00",
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 64
     },
     {
-     "id": null,
+     "id": 14952,
      "numero": "04",
      "nome": "1,40M",
      "desc": "1,40M - JR / SR / U25 / AST - 1,40M - JR/SR/U25/AST",
@@ -15927,7 +15929,8 @@
      "hora": "17:00",
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 29
     },
     {
      "id": null,
