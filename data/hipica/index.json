@@ -15949,7 +15949,13 @@
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
      "linkResultado": false,
-     "oe": 30
+     "oe": 30,
+     "res": true,
+     "n": 2,
+     "v": {
+      "c": "",
+      "h": "LEANDRO JOSE ABRAHAO"
+     }
     },
     {
      "id": null,
