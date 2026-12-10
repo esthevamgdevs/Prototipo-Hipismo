@@ -15930,7 +15930,13 @@
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
      "linkResultado": false,
-     "oe": 62
+     "oe": 62,
+     "res": true,
+     "n": 2,
+     "v": {
+      "c": "",
+      "h": "JOSE VLADEMIR VALERIO DE ALMEIDA"
+     }
     },
     {
      "id": 14952,
