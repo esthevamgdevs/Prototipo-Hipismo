@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-10T14:51:13.794Z",
+ "atualizadoEm": "2026-12-10T15:23:53.385Z",
  "torneios": [
   {
    "id": 3404,
@@ -15910,14 +15910,14 @@
      "hora": "12:00",
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
-     "linkResultado": false,
-     "oe": 32,
+     "linkResultado": true,
      "res": true,
-     "n": 12,
      "v": {
       "c": "",
       "h": "FERNANDO CAPOVILA"
-     }
+     },
+     "oe": 32,
+     "n": 12
     },
     {
      "id": 14950,
