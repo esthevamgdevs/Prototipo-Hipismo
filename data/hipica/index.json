@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-10T20:21:02.637Z",
+ "atualizadoEm": "2026-12-10T21:01:04.054Z",
  "torneios": [
   {
    "id": 3404,
@@ -15951,8 +15951,8 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "",
-      "h": "SOPHIA MASCIOLI LIDDLE"
+      "c": "ERIC ZORZETTO",
+      "h": "LEVISTO STAR"
      },
      "oe": 30,
      "n": 29
@@ -16007,18 +16007,6 @@
     },
     {
      "id": null,
-     "numero": "11B",
-     "nome": "MB-AMB",
-     "desc": "1,00M - MB-AMB - 1,00M - AMB/MB",
-     "altura": 1,
-     "dia": "2026-12-11",
-     "hora": null,
-     "pista": "AREIA - SERGIO BRANDÃO",
-     "gp": false,
-     "linkResultado": false
-    },
-    {
-     "id": null,
      "numero": "08",
      "nome": "1,40M",
      "desc": "1,40M - JR / SR / U25 / AST - 1,40M - JR/SR/U25/AST",
@@ -16026,6 +16014,18 @@
      "dia": "2026-12-11",
      "hora": "16:30",
      "pista": "AREIA - CEL. RENYLDO",
+     "gp": false,
+     "linkResultado": false
+    },
+    {
+     "id": null,
+     "numero": "11B",
+     "nome": "MB-AMB",
+     "desc": "1,00M - MB-AMB - 1,00M - AMB/MB",
+     "altura": 1,
+     "dia": "2026-12-11",
+     "hora": "17:00",
+     "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
      "linkResultado": false
     },
@@ -16060,7 +16060,7 @@
      "desc": "1,00M - MMR/JCB - 1,00M - JCB/MMR",
      "altura": 1,
      "dia": "2026-12-12",
-     "hora": "15:00",
+     "hora": "14:30",
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
      "linkResultado": false
@@ -16072,7 +16072,7 @@
      "desc": "1,00M - MB-AMB - 1,00M - AMB/MB",
      "altura": 1,
      "dia": "2026-12-12",
-     "hora": null,
+     "hora": "16:30",
      "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
      "linkResultado": false
@@ -16132,7 +16132,7 @@
      "desc": "0,80M - 0,80M - 80 - CBH",
      "altura": 0.8,
      "dia": "2026-12-12",
-     "hora": "11:00",
+     "hora": "11:30",
      "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
      "linkResultado": false
