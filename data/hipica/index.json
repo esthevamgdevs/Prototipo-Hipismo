@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-10T19:01:13.779Z",
+ "atualizadoEm": "2026-12-10T20:21:02.637Z",
  "torneios": [
   {
    "id": 3404,
@@ -15948,14 +15948,14 @@
      "hora": "17:00",
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
-     "linkResultado": false,
-     "oe": 30,
+     "linkResultado": true,
      "res": true,
-     "n": 7,
      "v": {
       "c": "",
-      "h": "FERNANDO JOSE DE ASSIS COSTA"
-     }
+      "h": "JULIO CIARLO DE SOUZA"
+     },
+     "oe": 30,
+     "n": 13
     },
     {
      "id": null,
