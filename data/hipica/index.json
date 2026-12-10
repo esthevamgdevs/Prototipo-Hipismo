@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-10T21:10:29.300Z",
+ "atualizadoEm": "2026-12-10T21:41:18.510Z",
  "torneios": [
   {
    "id": 3404,
@@ -15958,7 +15958,7 @@
      "n": 29
     },
     {
-     "id": null,
+     "id": 14946,
      "numero": "05",
      "nome": "1,20M",
      "desc": "1,20M - AM / JC / M / MR - 1,20M - AM/JC/M/MR",
@@ -15967,7 +15967,8 @@
      "hora": "08:30",
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 55
     },
     {
      "id": 14949,
@@ -15983,7 +15984,7 @@
      "oe": 32
     },
     {
-     "id": null,
+     "id": 14951,
      "numero": "07",
      "nome": "1,30M",
      "desc": "1,30M - AMT / JCT / JR / MT / PJR - PRÓ - 1,30M - AMT/JCT/JR/MT/PJR/SR",
@@ -15992,10 +15993,11 @@
      "hora": "13:30",
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 64
     },
     {
-     "id": null,
+     "id": 14938,
      "numero": "11A",
      "nome": "1,00M",
      "desc": "1,00M - MMR/JCB - 1,00M - JCB/MMR",
@@ -16004,7 +16006,8 @@
      "hora": "15:00",
      "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 48
     },
     {
      "id": null,
@@ -16019,7 +16022,7 @@
      "linkResultado": false
     },
     {
-     "id": null,
+     "id": 14940,
      "numero": "11B",
      "nome": "MB-AMB",
      "desc": "1,00M - MB-AMB - 1,00M - AMB/MB",
@@ -16028,7 +16031,8 @@
      "hora": "17:00",
      "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 33
     },
     {
      "id": null,
@@ -16055,7 +16059,7 @@
      "linkResultado": false
     },
     {
-     "id": null,
+     "id": 14939,
      "numero": "17A",
      "nome": "1,00M",
      "desc": "1,00M - MMR/JCB - 1,00M - JCB/MMR",
@@ -16064,7 +16068,8 @@
      "hora": "14:30",
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 0
     },
     {
      "id": null,
@@ -16091,7 +16096,7 @@
    "fim": "2026-12-13",
    "provas": [
     {
-     "id": null,
+     "id": 14995,
      "numero": "09",
      "nome": "0,80M",
      "desc": "0,80M - 0,80M - 80 - CBH",
@@ -16100,10 +16105,11 @@
      "hora": "08:00",
      "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 61
     },
     {
-     "id": null,
+     "id": 14997,
      "numero": "10",
      "nome": "0,90M",
      "desc": "0,90M - 0,90M - 90 - CBH",
@@ -16112,7 +16118,8 @@
      "hora": "11:30",
      "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 52
     },
     {
      "id": null,
