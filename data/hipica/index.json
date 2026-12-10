@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-10T21:01:04.054Z",
+ "atualizadoEm": "2026-12-10T21:10:29.300Z",
  "torneios": [
   {
    "id": 3404,
@@ -15970,7 +15970,7 @@
      "linkResultado": false
     },
     {
-     "id": null,
+     "id": 14949,
      "numero": "06",
      "nome": "1,20M",
      "desc": "1,20M - PRÓ - 1,20M - SR/HC",
@@ -15979,7 +15979,8 @@
      "hora": "11:30",
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 32
     },
     {
      "id": null,
