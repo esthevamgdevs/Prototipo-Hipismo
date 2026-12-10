@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-10T11:21:28.946Z",
+ "atualizadoEm": "2026-12-10T12:01:14.758Z",
  "torneios": [
   {
    "id": 3404,
@@ -15891,14 +15891,14 @@
      "hora": "08:30",
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
-     "linkResultado": false,
-     "oe": 73,
+     "linkResultado": true,
      "res": true,
-     "n": 12,
      "v": {
       "c": "",
-      "h": "JOAO PEDRO LOPES VALENTIM DO NASCIMENTO"
-     }
+      "h": "LAVINIA EID SUDANO RODRIGUES"
+     },
+     "oe": 73,
+     "n": 18
     },
     {
      "id": 14948,
