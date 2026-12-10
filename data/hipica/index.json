@@ -15892,7 +15892,13 @@
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
      "linkResultado": false,
-     "oe": 73
+     "oe": 73,
+     "res": true,
+     "n": 1,
+     "v": {
+      "c": "",
+      "h": "EDUARDA NAGY KOVALSKI SHOEL"
+     }
     },
     {
      "id": 14948,
