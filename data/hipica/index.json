@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-11T20:21:39.598Z",
+ "atualizadoEm": "2026-12-11T21:02:39.458Z",
  "torneios": [
   {
    "id": 3404,
@@ -16043,14 +16043,14 @@
      "hora": "16:30",
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
-     "linkResultado": false,
-     "oe": 30,
+     "linkResultado": true,
      "res": true,
-     "n": 12,
      "v": {
-      "c": "",
-      "h": "RAFAEL MIRANDA"
-     }
+      "c": "ERIC ZORZETTO",
+      "h": "LEVISTO STAR"
+     },
+     "oe": 30,
+     "n": 16
     },
     {
      "id": 14940,
@@ -16066,10 +16066,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "ALESSANDRA DA COSTA COUTINHO"
+      "h": "FABRICIO SAMIR DE MATTOS"
      },
      "oe": 31,
-     "n": 20
+     "n": 25
     },
     {
      "id": 14943,
@@ -16098,7 +16098,7 @@
      "oe": 55
     },
     {
-     "id": null,
+     "id": 14990,
      "numero": "17A",
      "nome": "1,00M",
      "desc": "1,00M - MMR/JCB - 1,00M - JCB/MMR",
@@ -16107,7 +16107,8 @@
      "hora": "14:30",
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 18
     },
     {
      "id": null,
