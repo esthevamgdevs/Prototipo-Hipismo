@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-11T19:41:56.508Z",
+ "atualizadoEm": "2026-12-11T20:21:39.598Z",
  "torneios": [
   {
    "id": 3404,
@@ -16024,14 +16024,14 @@
      "hora": "15:00",
      "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
-     "linkResultado": false,
-     "oe": 49,
+     "linkResultado": true,
      "res": true,
-     "n": 47,
      "v": {
       "c": "Marina Pfeil M.",
       "h": "RAVENNA"
-     }
+     },
+     "oe": 49,
+     "n": 47
     },
     {
      "id": 14953,
@@ -16044,7 +16044,7 @@
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
      "linkResultado": false,
-     "oe": 29
+     "oe": 30
     },
     {
      "id": 14940,
@@ -16056,8 +16056,14 @@
      "hora": "17:00",
      "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
-     "linkResultado": false,
-     "oe": 31
+     "linkResultado": true,
+     "res": true,
+     "v": {
+      "c": "",
+      "h": "BEATRIZ CALMON RIBEIRO"
+     },
+     "oe": 31,
+     "n": 3
     },
     {
      "id": 14943,
