@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-11T15:21:46.098Z",
+ "atualizadoEm": "2026-12-11T16:41:19.554Z",
  "torneios": [
   {
    "id": 3404,
@@ -16005,8 +16005,14 @@
      "hora": "13:30",
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
-     "linkResultado": false,
-     "oe": 64
+     "linkResultado": true,
+     "res": true,
+     "v": {
+      "c": "",
+      "h": "ARIANE MIDORI ODA"
+     },
+     "oe": 64,
+     "n": 5
     },
     {
      "id": 14938,
@@ -16138,14 +16144,14 @@
      "hora": "11:30",
      "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
-     "linkResultado": false,
-     "oe": 56,
+     "linkResultado": true,
      "res": true,
-     "n": 55,
      "v": {
       "c": "JULIANA FRANÇA DOMINGOS",
       "h": "PANCHO SHPR"
-     }
+     },
+     "oe": 56,
+     "n": 55
     },
     {
      "id": 14993,
