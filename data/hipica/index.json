@@ -16008,11 +16008,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "",
-      "h": "CRUIFF MACHADO PRIOSTE"
+      "c": "Gabriel Fonseca B.",
+      "h": "DOLLAR GIRL 3K (IA)"
      },
      "oe": 64,
-     "n": 44
+     "n": 46
     },
     {
      "id": 14938,
@@ -16025,7 +16025,13 @@
      "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
      "linkResultado": false,
-     "oe": 49
+     "oe": 49,
+     "res": true,
+     "n": 47,
+     "v": {
+      "c": "Marina Pfeil M.",
+      "h": "RAVENNA"
+     }
     },
     {
      "id": 14953,
