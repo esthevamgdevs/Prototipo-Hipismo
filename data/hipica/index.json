@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-11T14:01:52.818Z",
+ "atualizadoEm": "2026-12-11T14:41:53.728Z",
  "torneios": [
   {
    "id": 3404,
@@ -15986,14 +15986,14 @@
      "hora": "11:30",
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
-     "linkResultado": false,
-     "oe": 32,
+     "linkResultado": true,
      "res": true,
-     "n": 1,
      "v": {
       "c": "",
-      "h": "ANDRE NASCIMENTO XAVIER"
-     }
+      "h": "ISABELA GOMES GALVAO VIEIRA DE MORAES"
+     },
+     "oe": 32,
+     "n": 6
     },
     {
      "id": 14951,
@@ -16061,7 +16061,7 @@
      "oe": 72
     },
     {
-     "id": null,
+     "id": 14947,
      "numero": "13",
      "nome": "1,20M",
      "desc": "1,20M - AM / JC / M / MR - 1,20M - AM/JC/M/MR",
@@ -16070,7 +16070,8 @@
      "hora": "12:00",
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 55
     },
     {
      "id": null,
@@ -16138,10 +16139,10 @@
      "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
      "linkResultado": false,
-     "oe": 55
+     "oe": 56
     },
     {
-     "id": null,
+     "id": 14993,
      "numero": "15",
      "nome": "0,60M",
      "desc": "0,60M - 0,60M - 60 - CBH",
@@ -16150,10 +16151,11 @@
      "hora": "08:00",
      "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 59
     },
     {
-     "id": null,
+     "id": 14996,
      "numero": "16",
      "nome": "0,80M",
      "desc": "0,80M - 0,80M - 80 - CBH",
@@ -16162,7 +16164,8 @@
      "hora": "11:30",
      "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 60
     },
     {
      "id": null,
