@@ -15987,7 +15987,13 @@
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
      "linkResultado": false,
-     "oe": 32
+     "oe": 32,
+     "res": true,
+     "n": 1,
+     "v": {
+      "c": "",
+      "h": "ANDRE NASCIMENTO XAVIER"
+     }
     },
     {
      "id": 14951,
