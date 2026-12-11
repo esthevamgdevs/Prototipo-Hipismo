@@ -16044,7 +16044,13 @@
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
      "linkResultado": false,
-     "oe": 30
+     "oe": 30,
+     "res": true,
+     "n": 6,
+     "v": {
+      "c": "",
+      "h": "GIOVANNA VALLIAS"
+     }
     },
     {
      "id": 14940,
@@ -16059,11 +16065,11 @@
      "linkResultado": true,
      "res": true,
      "v": {
-      "c": "BEATRIZ CALMON RIBEIRO",
-      "h": "V CORNET"
+      "c": "",
+      "h": "EDELCIO ARISTEU DE PAULA FILHO"
      },
      "oe": 31,
-     "n": 8
+     "n": 14
     },
     {
      "id": 14943,
