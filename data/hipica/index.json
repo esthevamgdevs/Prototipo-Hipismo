@@ -15971,10 +15971,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "GIBA PALMA"
+      "h": "THIERRY DECOENE"
      },
      "oe": 55,
-     "n": 49
+     "n": 55
     },
     {
      "id": 14949,
@@ -16113,7 +16113,13 @@
      "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
      "linkResultado": false,
-     "oe": 60
+     "oe": 60,
+     "res": true,
+     "n": 60,
+     "v": {
+      "c": "ENZO CARPES MEDEIROS",
+      "h": "LUCKY BOY"
+     }
     },
     {
      "id": 14997,
