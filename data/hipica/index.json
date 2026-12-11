@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-11T10:42:14.634Z",
+ "atualizadoEm": "2026-12-11T12:02:13.370Z",
  "torneios": [
   {
    "id": 3404,
@@ -15967,14 +15967,14 @@
      "hora": "08:30",
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
-     "linkResultado": false,
-     "oe": 55,
+     "linkResultado": true,
      "res": true,
-     "n": 12,
      "v": {
       "c": "",
-      "h": "GIOVANA CICCI FARINHA MOURA"
-     }
+      "h": "DANILO FROLDI CARROZZA"
+     },
+     "oe": 55,
+     "n": 19
     },
     {
      "id": 14949,
