@@ -16139,7 +16139,13 @@
      "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
      "linkResultado": false,
-     "oe": 56
+     "oe": 56,
+     "res": true,
+     "n": 55,
+     "v": {
+      "c": "JULIANA FRANÇA DOMINGOS",
+      "h": "PANCHO SHPR"
+     }
     },
     {
      "id": 14993,
