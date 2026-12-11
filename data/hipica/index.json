@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-11T12:41:52.277Z",
+ "atualizadoEm": "2026-12-11T13:21:32.621Z",
  "torneios": [
   {
    "id": 3404,
@@ -16026,7 +16026,7 @@
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
      "linkResultado": false,
-     "oe": 30
+     "oe": 29
     },
     {
      "id": 14940,
@@ -16112,14 +16112,14 @@
      "hora": "08:00",
      "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
-     "linkResultado": false,
-     "oe": 60,
+     "linkResultado": true,
      "res": true,
-     "n": 60,
      "v": {
       "c": "ENZO CARPES MEDEIROS",
       "h": "LUCKY BOY"
-     }
+     },
+     "oe": 60,
+     "n": 60
     },
     {
      "id": 14997,
