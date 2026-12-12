@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-11T22:21:53.032Z",
+ "atualizadoEm": "2026-12-12T10:42:04.285Z",
  "torneios": [
   {
    "id": 3404,
@@ -16081,7 +16081,7 @@
      "hora": "08:00",
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
-     "linkResultado": false,
+     "linkResultado": true,
      "oe": 72
     },
     {
@@ -16121,7 +16121,7 @@
      "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
      "linkResultado": false,
-     "oe": 32
+     "oe": 31
     }
    ],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3506"
@@ -16212,7 +16212,7 @@
      "linkResultado": false
     },
     {
-     "id": null,
+     "id": 14998,
      "numero": "23",
      "nome": "0,90M",
      "desc": "0,90M - 0,90M - 90 - CBH",
@@ -16221,7 +16221,8 @@
      "hora": "11:00",
      "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 56
     }
    ],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3507"
