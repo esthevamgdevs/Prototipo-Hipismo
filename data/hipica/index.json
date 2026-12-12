@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-12T16:21:34.053Z",
+ "atualizadoEm": "2026-12-12T17:01:25.138Z",
  "torneios": [
   {
    "id": 3404,
@@ -16214,7 +16214,7 @@
      "hora": "11:30",
      "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
-     "linkResultado": false,
+     "linkResultado": true,
      "res": true,
      "v": {
       "c": "Laura Pecoroni S. R.",
@@ -16224,7 +16224,7 @@
      "n": 60
     },
     {
-     "id": null,
+     "id": 14994,
      "numero": "22",
      "nome": "0,60M",
      "desc": "0,60M - 0,60M - 60 - CBH",
@@ -16233,7 +16233,8 @@
      "hora": "08:00",
      "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
-     "linkResultado": false
+     "linkResultado": false,
+     "oe": 60
     },
     {
      "id": 14998,
