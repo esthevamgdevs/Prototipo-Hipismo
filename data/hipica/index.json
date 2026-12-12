@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-12T17:41:28.781Z",
+ "atualizadoEm": "2026-12-12T20:11:21.243Z",
  "torneios": [
   {
    "id": 3404,
@@ -16138,14 +16138,14 @@
      "hora": "16:30",
      "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
-     "linkResultado": false,
-     "oe": 31,
+     "linkResultado": true,
      "res": true,
-     "n": 17,
      "v": {
-      "c": "",
-      "h": "JULIANA BACCELLI"
-     }
+      "c": "CLAUDIA AMARAL",
+      "h": "HIURY CLIMBER (TE)"
+     },
+     "oe": 31,
+     "n": 23
     }
    ],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3506"
