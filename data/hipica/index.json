@@ -16085,10 +16085,10 @@
      "res": true,
      "v": {
       "c": "",
-      "h": "JULIA QUEIROZ DE MATOS"
+      "h": "ALANA GARIBALDI"
      },
      "oe": 72,
-     "n": 50
+     "n": 55
     },
     {
      "id": 14947,
@@ -16190,7 +16190,13 @@
      "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
      "linkResultado": false,
-     "oe": 60
+     "oe": 60,
+     "res": true,
+     "n": 58,
+     "v": {
+      "c": "MARIA CLARA SAVISKI",
+      "h": "CHOCO FLOCK"
+     }
     },
     {
      "id": 14996,
