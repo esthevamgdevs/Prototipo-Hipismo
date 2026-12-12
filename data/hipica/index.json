@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-12T13:21:27.033Z",
+ "atualizadoEm": "2026-12-12T14:31:31.771Z",
  "torneios": [
   {
    "id": 3404,
@@ -16209,7 +16209,13 @@
      "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
      "linkResultado": false,
-     "oe": 60
+     "res": true,
+     "v": {
+      "c": "",
+      "h": "LUIZA GUEDES GRANGEON GALVAO"
+     },
+     "oe": 60,
+     "n": 1
     },
     {
      "id": null,
