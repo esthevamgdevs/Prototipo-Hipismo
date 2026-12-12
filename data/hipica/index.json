@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-12T17:01:25.138Z",
+ "atualizadoEm": "2026-12-12T17:41:28.781Z",
  "torneios": [
   {
    "id": 3404,
@@ -16119,8 +16119,14 @@
      "hora": "14:30",
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
-     "linkResultado": false,
-     "oe": 49
+     "linkResultado": true,
+     "res": true,
+     "v": {
+      "c": "",
+      "h": "MARIA FERNANDA TAPAJÓS CALDEIRA"
+     },
+     "oe": 49,
+     "n": 1
     },
     {
      "id": 14941,
