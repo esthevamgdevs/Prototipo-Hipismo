@@ -16101,7 +16101,13 @@
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
      "linkResultado": false,
-     "oe": 55
+     "oe": 55,
+     "res": true,
+     "n": 1,
+     "v": {
+      "c": "",
+      "h": "THIERRY DECOENE"
+     }
     },
     {
      "id": 14939,
