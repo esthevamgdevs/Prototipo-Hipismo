@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-12T10:42:04.285Z",
+ "atualizadoEm": "2026-12-12T11:21:40.465Z",
  "torneios": [
   {
    "id": 3404,
@@ -16082,13 +16082,13 @@
      "pista": "AREIA - CEL. RENYLDO",
      "gp": false,
      "linkResultado": true,
-     "oe": 72,
      "res": true,
-     "n": 10,
      "v": {
-      "c": "Isabella Butka D. C.",
-      "h": "LEGOLAS FAAM"
-     }
+      "c": "",
+      "h": "CECY MENDES G. DA MOTA"
+     },
+     "oe": 72,
+     "n": 21
     },
     {
      "id": 14947,
@@ -16190,7 +16190,7 @@
      "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
      "linkResultado": false,
-     "oe": 59
+     "oe": 60
     },
     {
      "id": 14996,
