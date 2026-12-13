@@ -16246,7 +16246,13 @@
      "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
      "linkResultado": false,
-     "oe": 60
+     "oe": 60,
+     "res": true,
+     "n": 58,
+     "v": {
+      "c": "Laura Raphaelly M.",
+      "h": "FRIDA"
+     }
     },
     {
      "id": 14998,
