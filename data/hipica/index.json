@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-13T17:11:06.337Z",
+ "atualizadoEm": "2026-12-13T21:01:13.867Z",
  "torneios": [
   {
    "id": 3404,
@@ -15877,7 +15877,7 @@
    "nome": "COPA DO BRASIL 2026",
    "modalidade": "SALTO",
    "local": "CLUBE HIPICO DE SANTO AMARO",
-   "status": "Torneio em Andamento",
+   "status": "Torneio Concluído",
    "inicio": "2026-12-09",
    "fim": "2026-12-13",
    "provas": [
