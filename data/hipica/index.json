@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-13T13:20:57.558Z",
+ "atualizadoEm": "2026-12-13T16:01:01.599Z",
  "torneios": [
   {
    "id": 3404,
@@ -16264,14 +16264,14 @@
      "hora": "11:00",
      "pista": "AREIA - SERGIO BRANDÃO",
      "gp": false,
-     "linkResultado": false,
-     "oe": 56,
+     "linkResultado": true,
      "res": true,
-     "n": 54,
      "v": {
       "c": "MATHEUS FERREIRA BASTOS",
       "h": "HERA"
-     }
+     },
+     "oe": 56,
+     "n": 54
     }
    ],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3507"
