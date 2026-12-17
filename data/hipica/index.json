@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-17T17:59:35.420Z",
+ "atualizadoEm": "2026-12-17T21:12:19.889Z",
  "torneios": [
   {
    "id": 3404,
@@ -13054,6 +13054,17 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3367"
   },
   {
+   "id": 3562,
+   "nome": "CSN BAHIA – CHUIN",
+   "modalidade": "SALTO",
+   "local": "FEDERACAO HIPICA DA BAHIA",
+   "status": "Inscrições em Breve",
+   "inicio": "2026-10-28",
+   "fim": "2026-10-31",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3562"
+  },
+  {
    "id": 3492,
    "nome": "CONCURSO DE SALTO ESTADUAL - HARAS MANOEL LEÃO 2026",
    "modalidade": "SALTO",
@@ -16236,6 +16247,17 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3352"
   },
   {
+   "id": 3565,
+   "nome": "III COPA LEÃO DO NORTE DE HIPISMO 7ª ETAPA CNNE",
+   "modalidade": "SALTO",
+   "local": "FEDERAÇÃO PAULISTA DE HIPISMO",
+   "status": "Inscrições em Breve",
+   "inicio": "2026-12-03",
+   "fim": "2026-12-05",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3565"
+  },
+  {
    "id": 3353,
    "nome": "CSN COPA DO BRASIL",
    "modalidade": "SALTO",
@@ -16803,6 +16825,61 @@
    "fim": "2027-10-24",
    "provas": [],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3559"
+  },
+  {
+   "id": 3561,
+   "nome": "JOGOS EQUESTRES PAULISTA DE SALTO E INICIANTE 2027",
+   "modalidade": "SALTO",
+   "local": "CLUBE HIPICO DE SANTO AMARO",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-10-28",
+   "fim": "2027-10-31",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3561"
+  },
+  {
+   "id": 3563,
+   "nome": "CSN 82º ANIVERSÁRIO DA SHPR 2027",
+   "modalidade": "SALTO",
+   "local": "FEDERACAO PARANAENSE DE HIPISMO",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-11-05",
+   "fim": "2027-11-07",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3563"
+  },
+  {
+   "id": 3564,
+   "nome": "CSI2*-W RIO DE JANEIRO 2027",
+   "modalidade": "SALTO",
+   "local": "FEDERACAO EQUESTRE DO ESTADO DO RIO DE JANEIRO",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-11-17",
+   "fim": "2027-11-21",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3564"
+  },
+  {
+   "id": 3566,
+   "nome": "CSN 12º TOP RIDERS 2027",
+   "modalidade": "SALTO",
+   "local": "SOCIEDADE HIPICA PAULISTA",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-12-03",
+   "fim": "2027-12-05",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3566"
+  },
+  {
+   "id": 3567,
+   "nome": "CSN 7º ANIVERSÁRIO DTC 2027",
+   "modalidade": "SALTO",
+   "local": "DODA TRAINING CENTER",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-12-15",
+   "fim": "2027-12-19",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3567"
   }
  ]
 }
