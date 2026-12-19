@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-17T21:12:19.889Z",
+ "atualizadoEm": "2026-12-19T17:12:22.209Z",
  "torneios": [
   {
    "id": 3404,
@@ -78,6 +78,28 @@
    "fim": null,
    "provas": [],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3521"
+  },
+  {
+   "id": 3568,
+   "nome": "1ª ETAPA CENTRAL CUP HARAS NASHVILLE 2027",
+   "modalidade": "SALTO INICIANTE",
+   "local": "",
+   "status": "Inscrições em Breve",
+   "inicio": null,
+   "fim": null,
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3568"
+  },
+  {
+   "id": 3569,
+   "nome": "1ª ETAPA METROPOLITAN CUP - CCSP 2027",
+   "modalidade": "SALTO INICIANTE",
+   "local": "",
+   "status": "Inscrições em Breve",
+   "inicio": null,
+   "fim": null,
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3569"
   },
   {
    "id": 3411,
