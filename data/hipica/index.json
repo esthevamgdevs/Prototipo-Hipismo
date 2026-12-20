@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-19T17:12:22.209Z",
+ "atualizadoEm": "2026-12-20T17:18:08.346Z",
  "torneios": [
   {
    "id": 3404,
@@ -16728,6 +16728,17 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3520"
   },
   {
+   "id": 3570,
+   "nome": "TAÇA FPH INICIANTES SASA HORSES 2027 - 1ª ETAPA SHP",
+   "modalidade": "SALTO INICIANTE",
+   "local": "SOCIEDADE HIPICA PAULISTA",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-04-11",
+   "fim": "2027-04-14",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3570"
+  },
+  {
    "id": 3524,
    "nome": "CSN CIDADE DE CURITIBA 2027",
    "modalidade": "SALTO",
@@ -16737,6 +16748,28 @@
    "fim": "2027-04-25",
    "provas": [],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3524"
+  },
+  {
+   "id": 3571,
+   "nome": "TAÇA FPH INICIANTES SASA HORSES 2027 - 2ª ETAPA HVR",
+   "modalidade": "SALTO INICIANTE",
+   "local": "HIPICA VILLA REAL",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-04-22",
+   "fim": "2027-04-25",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3571"
+  },
+  {
+   "id": 3577,
+   "nome": "CAMPEONATO PAULISTA DE JOVENS CAVALEIROS 2027",
+   "modalidade": "SALTO",
+   "local": "HIPICA VILLA REAL",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-04-22",
+   "fim": "2027-04-25",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3577"
   },
   {
    "id": 3528,
@@ -16772,6 +16805,17 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3532"
   },
   {
+   "id": 3572,
+   "nome": "CAMPEONATO PAULISTA INICIANTE E 3ª ETAPA TAÇA FPH INICIANTES SASA HORSES 2027 - SHC",
+   "modalidade": "SALTO INICIANTE",
+   "local": "SOCIEDADE HIPICA DE CAMPINAS",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-05-20",
+   "fim": "2027-05-23",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3572"
+  },
+  {
    "id": 3535,
    "nome": "CAMPEONATO PAULISTA DE AMADOR 2027",
    "modalidade": "SALTO",
@@ -16781,6 +16825,17 @@
    "fim": "2027-06-06",
    "provas": [],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3535"
+  },
+  {
+   "id": 3573,
+   "nome": "TAÇA FPH INICIANTES SASA HORSES 2027 - 4ª ETAPA CHTSJ",
+   "modalidade": "SALTO INICIANTE",
+   "local": "CENTRO HIPICO TERRAS DE SAO JOSE I",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-06-10",
+   "fim": "2027-06-13",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3573"
   },
   {
    "id": 3543,
@@ -16795,7 +16850,7 @@
   },
   {
    "id": 3544,
-   "nome": "CAMPEONATO PAULISTA DO INTERIOR DE SALTO, SALTO INICIANTE E CAVALOS NOVOS 2027",
+   "nome": "CAMPEONATO PAULISTA DO INTERIOR DE SALTO E CAVALOS NOVOS 2027",
    "modalidade": "SALTO",
    "local": "COOPER - COMERCIO IMPORTACAO E EXPORTACAO LTDA",
    "status": "Inscrições em Breve",
@@ -16803,6 +16858,17 @@
    "fim": "2027-08-15",
    "provas": [],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3544"
+  },
+  {
+   "id": 3574,
+   "nome": "CP DO INTERIOR DE SALTO INICIANTE E TAÇA FPH INICIANTES SASA HORSES 2027 - 5ª ETAPA - HC",
+   "modalidade": "SALTO INICIANTE",
+   "local": "COOPER - COMERCIO IMPORTACAO E EXPORTACAO LTDA",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-08-12",
+   "fim": "2027-08-15",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3574"
   },
   {
    "id": 3552,
@@ -16850,7 +16916,7 @@
   },
   {
    "id": 3561,
-   "nome": "JOGOS EQUESTRES PAULISTA DE SALTO E INICIANTE 2027",
+   "nome": "JOGOS EQUESTRES PAULISTA DE SALTO 2027",
    "modalidade": "SALTO",
    "local": "CLUBE HIPICO DE SANTO AMARO",
    "status": "Inscrições em Breve",
@@ -16858,6 +16924,17 @@
    "fim": "2027-10-31",
    "provas": [],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3561"
+  },
+  {
+   "id": 3576,
+   "nome": "JOGOS EQUESTRES PAULISTAS INICIANTE - TAÇA FPH INICIANTES SASA HORSES 2027 - 7ª ETAPA - CHSA",
+   "modalidade": "SALTO INICIANTE",
+   "local": "CLUBE HIPICO DE SANTO AMARO",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-10-28",
+   "fim": "2027-10-31",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3576"
   },
   {
    "id": 3563,
