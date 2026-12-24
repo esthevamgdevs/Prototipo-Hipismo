@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-24T12:12:39.031Z",
+ "atualizadoEm": "2026-12-24T17:12:46.774Z",
  "torneios": [
   {
    "id": 3404,
@@ -15270,25 +15270,6 @@
      "n": 39
     },
     {
-     "id": 14858,
-     "numero": "11",
-     "nome": "CN 04 ANOS",
-     "desc": "CN 04 ANOS - HC 05 ANOS - 1,05M - CN4/HC 05 ANOS",
-     "altura": 1.05,
-     "dia": "2026-12-04",
-     "hora": "09:00",
-     "pista": "AREIA - Nelson Pessoa Filho (Neco)",
-     "gp": false,
-     "linkResultado": true,
-     "res": true,
-     "v": {
-      "c": "",
-      "h": "GABRIEL DE QUEIROZ GOUVEIA"
-     },
-     "oe": 10,
-     "n": 1
-    },
-    {
      "id": 14829,
      "numero": "08A",
      "nome": "1,10M",
@@ -15306,6 +15287,25 @@
      },
      "oe": 38,
      "n": 37
+    },
+    {
+     "id": 14858,
+     "numero": "11",
+     "nome": "CN 04 ANOS",
+     "desc": "CN 04 ANOS - HC 05 ANOS - 1,05M - CN4/HC 05 ANOS",
+     "altura": 1.05,
+     "dia": "2026-12-04",
+     "hora": "09:00",
+     "pista": "AREIA - Nelson Pessoa Filho (Neco)",
+     "gp": false,
+     "linkResultado": true,
+     "res": true,
+     "v": {
+      "c": "",
+      "h": "GABRIEL DE QUEIROZ GOUVEIA"
+     },
+     "oe": 10,
+     "n": 1
     },
     {
      "id": 14832,
@@ -15346,25 +15346,6 @@
      "n": 15
     },
     {
-     "id": 14862,
-     "numero": "13",
-     "nome": "CN 06 ANOS",
-     "desc": "CN 06 ANOS - HC 07 ANOS - 1,25M - CN6/HC 07 ANOS",
-     "altura": 1.25,
-     "dia": "2026-12-04",
-     "hora": "13:00",
-     "pista": "AREIA - Nelson Pessoa Filho (Neco)",
-     "gp": false,
-     "linkResultado": true,
-     "res": true,
-     "v": {
-      "c": "LUIZ EDUARDO REQUIAO STRUTZ",
-      "h": "BRENDA JMEN"
-     },
-     "oe": 49,
-     "n": 47
-    },
-    {
      "id": 14838,
      "numero": "09A",
      "nome": "1,20M",
@@ -15382,6 +15363,25 @@
      },
      "oe": 47,
      "n": 45
+    },
+    {
+     "id": 14862,
+     "numero": "13",
+     "nome": "CN 06 ANOS",
+     "desc": "CN 06 ANOS - HC 07 ANOS - 1,25M - CN6/HC 07 ANOS",
+     "altura": 1.25,
+     "dia": "2026-12-04",
+     "hora": "13:00",
+     "pista": "AREIA - Nelson Pessoa Filho (Neco)",
+     "gp": false,
+     "linkResultado": true,
+     "res": true,
+     "v": {
+      "c": "LUIZ EDUARDO REQUIAO STRUTZ",
+      "h": "BRENDA JMEN"
+     },
+     "oe": 49,
+     "n": 47
     },
     {
      "id": 14835,
