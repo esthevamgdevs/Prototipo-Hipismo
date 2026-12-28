@@ -1,0 +1,44 @@
+name: Testar aviso no celular
+
+# Só roda quando alguém aperta "Run workflow". Manda um aviso para um único aparelho.
+# Como usar: no Salta do celular, ative os avisos e siga um torneio já encerrado. Depois, escreva aqui
+# o número dele (é o que aparece no endereço do torneio, depois de "#t=").
+on:
+  workflow_dispatch:
+    inputs:
+      torneio:
+        description: "Número de um torneio encerrado que só o seu aparelho segue"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # Mesmas versões fixadas da coleta (coletar-hipica.yml)
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+
+      - name: Instalar dependências
+        working-directory: scripts/hipica
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Enviar o aviso de teste
+        working-directory: scripts/hipica
+        timeout-minutes: 3
+        env:
+          TORNEIO: ${{ inputs.torneio }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          VAPID_PUBLIC_KEY: ${{ secrets.VAPID_PUBLIC_KEY }}
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          VAPID_SUBJECT: ${{ secrets.VAPID_SUBJECT }}
+        run: node testar-aviso.mjs

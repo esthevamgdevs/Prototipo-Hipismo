@@ -1,0 +1,16 @@
+{
+  "name": "Salta · Provas de salto",
+  "short_name": "Salta",
+  "description": "Calendário, ordem de entrada e resultados das provas de salto no Brasil.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#123D30",
+  "theme_color": "#123D30",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "./icon-192-v2.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512-v2.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
