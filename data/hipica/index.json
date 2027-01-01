@@ -1,6 +1,6 @@
 {
  "fonte": "Federação Paulista de Hipismo (fph.com.br)",
- "atualizadoEm": "2026-12-24T17:12:46.774Z",
+ "atualizadoEm": "2027-01-01T00:12:38.804Z",
  "torneios": [
   {
    "id": 3404,
@@ -111,39 +111,6 @@
    "fim": "2026-01-10",
    "provas": [],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3411"
-  },
-  {
-   "id": 3512,
-   "nome": "CSN TAÇA BAHIA RJ 1ª ETAPA CNNE",
-   "modalidade": "SALTO",
-   "local": "FEDERACAO HIPICA DA BAHIA",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-02-18",
-   "fim": "2026-02-21",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3512"
-  },
-  {
-   "id": 3513,
-   "nome": "CSN CAVALO DE RAÇA - SUMMER ONE",
-   "modalidade": "SALTO",
-   "local": "FEDERACAO HIPICA DE GOIAS",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-02-18",
-   "fim": "2026-02-21",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3513"
-  },
-  {
-   "id": 3514,
-   "nome": "CSN TORNEIO DE ABERTURA - 7ª ETAPA CIRCUITO DE CAVALOS NOVOS CBH",
-   "modalidade": "SALTO",
-   "local": "FEDERACAO PARANAENSE DE HIPISMO",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-02-18",
-   "fim": "2026-02-21",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3514"
   },
   {
    "id": 3371,
@@ -1003,17 +970,6 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3371"
   },
   {
-   "id": 3515,
-   "nome": "CSN COPA DE VERÃO SHBR",
-   "modalidade": "SALTO",
-   "local": "FEDERAÇÃO HIPICA DE BRASILIA",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-02-26",
-   "fim": "2026-02-28",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3515"
-  },
-  {
    "id": 3305,
    "nome": "CSN COPA DE VERÃO SHBR",
    "modalidade": "SALTO",
@@ -1023,17 +979,6 @@
    "fim": "2026-03-01",
    "provas": [],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3305"
-  },
-  {
-   "id": 3516,
-   "nome": "CSN TORNEIO DE VERÃO - 8ª ETAPA CIRCUITO DE CAVALOS NOVOS CBH",
-   "modalidade": "SALTO",
-   "local": "CLUBE HIPICO DE SANTO AMARO",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-03-03",
-   "fim": "2026-03-07",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3516"
   },
   {
    "id": 3407,
@@ -1357,28 +1302,6 @@
     }
    ],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3410"
-  },
-  {
-   "id": 3518,
-   "nome": "CSN SUMMER TOUR - 1ª ETAPA SELETIVA DA JUVENTUDE - 9ª ETAPA CIRCUITO DE CAVALOS NOVOS CBH",
-   "modalidade": "SALTO",
-   "local": "FEDERACAO PARANAENSE DE HIPISMO",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-03-17",
-   "fim": "2026-03-21",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3518"
-  },
-  {
-   "id": 3519,
-   "nome": "CSN COPA CHA DE HIPISMO - 2ª ETAPA CNNE",
-   "modalidade": "SALTO",
-   "local": "FEDERAÇÃO HÍPICA DE SERGIPE",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-03-18",
-   "fim": "2026-03-21",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3519"
   },
   {
    "id": 3409,
@@ -2538,17 +2461,6 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3412"
   },
   {
-   "id": 3522,
-   "nome": "3º CSN IMPACTO/SRPR – EXPO LONDRINA",
-   "modalidade": "SALTO",
-   "local": "FEDERACAO PARANAENSE DE HIPISMO",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-04-14",
-   "fim": "2026-04-18",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3522"
-  },
-  {
    "id": 3311,
    "nome": "CSN CENTRO HIPICO IMPACTO",
    "modalidade": "SALTO",
@@ -2811,17 +2723,6 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3414"
   },
   {
-   "id": 3523,
-   "nome": "CSI-W CIDADE DE CURITIBA",
-   "modalidade": "SALTO",
-   "local": "FEDERACAO PARANAENSE DE HIPISMO",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-04-21",
-   "fim": "2026-04-25",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3523"
-  },
-  {
    "id": 3314,
    "nome": "CSI-W / CSN CURITIBA 2ª ETAPA CIRCUITO SENIOR TOP 2ª ETAPA CIRCUITO AMADOR/MASTER",
    "modalidade": "SALTO",
@@ -2831,28 +2732,6 @@
    "fim": "2026-04-26",
    "provas": [],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3314"
-  },
-  {
-   "id": 3525,
-   "nome": "COPA BRASÍLIA DE HIPISMO",
-   "modalidade": "SALTO",
-   "local": "FEDERAÇÃO HIPICA DE BRASILIA",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-04-22",
-   "fim": "2026-04-25",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3525"
-  },
-  {
-   "id": 3526,
-   "nome": "XXX COPA PERNAMBUCO DE HIPISMO - 3ª ETAPA CNNE - 2ª ETAPA SELETIVA DA JUVENTUDE",
-   "modalidade": "SALTO",
-   "local": "FEDERACAO EQUESTRE DE PERNAMBUCO",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-04-23",
-   "fim": "2026-04-25",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3526"
   },
   {
    "id": 3415,
@@ -2937,17 +2816,6 @@
     }
    ],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3415"
-  },
-  {
-   "id": 3527,
-   "nome": "CSI2* CAMPINAS",
-   "modalidade": "SALTO",
-   "local": "SOCIEDADE HIPICA DE CAMPINAS",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-04-27",
-   "fim": "2026-05-02",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3527"
   },
   {
    "id": 3417,
@@ -3450,28 +3318,6 @@
    "fim": "2026-05-10",
    "provas": [],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3316"
-  },
-  {
-   "id": 3529,
-   "nome": "CSN CASA CBH - 3ª ETAPA SELETIVA DA JUVENTUDE",
-   "modalidade": "SALTO",
-   "local": "CONFEDERACAO BRASILEIRA DE HIPISMO",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-05-07",
-   "fim": "2026-05-09",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3529"
-  },
-  {
-   "id": 3530,
-   "nome": "CAMPEONATO PAULISTA DA JUVENTUDE E CAMPEONATO PAULISTA DE SENIOR E SENIOR ESPECIAL",
-   "modalidade": "SALTO",
-   "local": "CLUBE HIPICO DE SANTO AMARO",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-05-07",
-   "fim": "2026-05-09",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3530"
   },
   {
    "id": 3416,
@@ -4618,17 +4464,6 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3318"
   },
   {
-   "id": 3533,
-   "nome": "CSN CONTAGEM",
-   "modalidade": "SALTO",
-   "local": "FEDERACAO HIPICA DE MINAS GERAIS",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-05-21",
-   "fim": "2026-05-23",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3533"
-  },
-  {
    "id": 3319,
    "nome": "CSN FAZENDA CAVALO DE RAÇA",
    "modalidade": "SALTO",
@@ -5035,17 +4870,6 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3426"
   },
   {
-   "id": 3534,
-   "nome": "CSN COPA JK DE HIPISMO",
-   "modalidade": "SALTO",
-   "local": "FEDERAÇÃO HIPICA DE BRASILIA",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-05-28",
-   "fim": "2026-05-30",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3534"
-  },
-  {
    "id": 3321,
    "nome": "CSN COPA VILLAGEMALL - 4ª ETAPA CIRCUITO SENIOR TOP - 3ª SELETIVA ODESUR - 2ª ETAPA CIRCUITO INDOOR",
    "modalidade": "SALTO",
@@ -5223,17 +5047,6 @@
     }
    ],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3445"
-  },
-  {
-   "id": 3536,
-   "nome": "EQUESTRIAN FESTIVAL",
-   "modalidade": "SALTO",
-   "local": "FEDERAÇÃO PAULISTA DE HIPISMO",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-06-09",
-   "fim": "2026-06-13",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3536"
   },
   {
    "id": 3433,
@@ -5606,17 +5419,6 @@
     }
    ],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3433"
-  },
-  {
-   "id": 3537,
-   "nome": "CSIE PHBR – CANDANGÃO",
-   "modalidade": "SALTO",
-   "local": "FEDERAÇÃO HIPICA DE BRASILIA",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-06-10",
-   "fim": "2026-06-13",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3537"
   },
   {
    "id": 3322,
@@ -6216,17 +6018,6 @@
     }
    ],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3444"
-  },
-  {
-   "id": 3538,
-   "nome": "CSN 56ª COPA SÃO PAULO",
-   "modalidade": "SALTO",
-   "local": "SOCIEDADE HIPICA PAULISTA",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-06-16",
-   "fim": "2026-06-20",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3538"
   },
   {
    "id": 3438,
@@ -7471,28 +7262,6 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3328"
   },
   {
-   "id": 3540,
-   "nome": "CAMPEONATO SUL-AMERICANO DE CAVALOS NOVOS",
-   "modalidade": "SALTO",
-   "local": "FEDERAÇÃO PAULISTA DE HIPISMO",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-07-14",
-   "fim": "2026-07-18",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3540"
-  },
-  {
-   "id": 3541,
-   "nome": "CAMPEONATO SUL-AMERICANO DE AMADOR",
-   "modalidade": "SALTO",
-   "local": "FEDERAÇÃO PAULISTA DE HIPISMO",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-07-14",
-   "fim": "2026-07-18",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3541"
-  },
-  {
    "id": 3439,
    "nome": "SUL-AMERICANO DE CAVALOS NOVOS 6ª ETAPA FINAL PREPARATÓRIA SULAMERICANO CN LANAKEN",
    "modalidade": "SALTO",
@@ -8016,17 +7785,6 @@
     }
    ],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3460"
-  },
-  {
-   "id": 3542,
-   "nome": "CSN JUNIA RABELLO",
-   "modalidade": "SALTO",
-   "local": "FEDERACAO HIPICA DE MINAS GERAIS",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-08-02",
-   "fim": "2026-08-05",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3542"
   },
   {
    "id": 3332,
@@ -8794,39 +8552,6 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3480"
   },
   {
-   "id": 3545,
-   "nome": "BCC CAPITAL SHOW",
-   "modalidade": "SALTO",
-   "local": "FEDERAÇÃO HIPICA DE BRASILIA",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-08-13",
-   "fim": "2026-08-15",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3545"
-  },
-  {
-   "id": 3546,
-   "nome": "CSI SHP INDOOR",
-   "modalidade": "SALTO",
-   "local": "SOCIEDADE HIPICA PAULISTA",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-08-16",
-   "fim": "2026-08-22",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3546"
-  },
-  {
-   "id": 3547,
-   "nome": "CSN 37º INDOOR",
-   "modalidade": "SALTO",
-   "local": "SOCIEDADE HIPICA PAULISTA",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-08-16",
-   "fim": "2026-08-22",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3547"
-  },
-  {
    "id": 3447,
    "nome": "CSN CEHJUR",
    "modalidade": "SALTO",
@@ -8858,17 +8583,6 @@
    "fim": "2026-08-23",
    "provas": [],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3465"
-  },
-  {
-   "id": 3383,
-   "nome": "CSI AMADORES",
-   "modalidade": "SALTO",
-   "local": "CONFEDERACAO BRASILEIRA DE HIPISMO",
-   "status": "Adiado",
-   "inicio": "2026-08-27",
-   "fim": "2026-08-30",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3383"
   },
   {
    "id": 3481,
@@ -8929,17 +8643,6 @@
     }
    ],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3481"
-  },
-  {
-   "id": 3548,
-   "nome": "CSI ANIVERSÁRIO CHSA",
-   "modalidade": "SALTO",
-   "local": "CLUBE HIPICO DE SANTO AMARO",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-09-01",
-   "fim": "2026-09-07",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3548"
   },
   {
    "id": 3470,
@@ -10166,28 +9869,6 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3482"
   },
   {
-   "id": 3550,
-   "nome": "CSN 65º ANIVERSÁRIO DA SHBR",
-   "modalidade": "SALTO",
-   "local": "FEDERAÇÃO HIPICA DE BRASILIA",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-09-09",
-   "fim": "2026-09-12",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3550"
-  },
-  {
-   "id": 3551,
-   "nome": "CSN CIDADE DE FORTALEZA 5ª ETAPA CNNE",
-   "modalidade": "SALTO",
-   "local": "FEDERACAO EQUESTRE DO CEARA",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-09-09",
-   "fim": "2026-09-12",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3551"
-  },
-  {
    "id": 3486,
    "nome": "2ª ETAPA RANKING CIRCUITO ESTADUAL FPH DE CAVALOS NOVOS 2026",
    "modalidade": "SALTO",
@@ -10953,28 +10634,6 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3467"
   },
   {
-   "id": 3554,
-   "nome": "CSN COPA VILLAGE MALL",
-   "modalidade": "SALTO",
-   "local": "FEDERACAO EQUESTRE DO ESTADO DO RIO DE JANEIRO",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-09-16",
-   "fim": "2026-09-19",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3554"
-  },
-  {
-   "id": 3555,
-   "nome": "BRASÍLIA INTERNATIONAL HORSE SHOW – BIHS",
-   "modalidade": "SALTO",
-   "local": "FEDERAÇÃO HIPICA DE BRASILIA",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-09-20",
-   "fim": "2026-09-26",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3555"
-  },
-  {
    "id": 3487,
    "nome": "CAMPEONATO PAULISTA AMAZONAS INICIANTE - 2026",
    "modalidade": "SALTO PARA INICIANTES",
@@ -11137,28 +10796,6 @@
     }
    ],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3487"
-  },
-  {
-   "id": 3340,
-   "nome": "CSN 65º ANIVERSÁRIO DA SHBR",
-   "modalidade": "SALTO",
-   "local": "FEDERAÇÃO HIPICA DE BRASILIA",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-09-25",
-   "fim": "2026-09-27",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3340"
-  },
-  {
-   "id": 3341,
-   "nome": "CSN MINAS GERAIS",
-   "modalidade": "SALTO",
-   "local": "FEDERACAO HIPICA DE MINAS GERAIS",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-09-25",
-   "fim": "2026-09-27",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3341"
   },
   {
    "id": 3485,
@@ -11627,17 +11264,6 @@
     }
    ],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3485"
-  },
-  {
-   "id": 3556,
-   "nome": "CSN CIDADE DE CAMPINAS",
-   "modalidade": "SALTO",
-   "local": "SOCIEDADE HIPICA DE CAMPINAS",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-09-28",
-   "fim": "2026-10-03",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3556"
   },
   {
    "id": 3488,
@@ -12758,17 +12384,6 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3490"
   },
   {
-   "id": 3558,
-   "nome": "COPA MACEIÓ DE HIPISMO CAMPEONATO NORTE-NORDESTE 6ª ETAPA CNNE",
-   "modalidade": "SALTO",
-   "local": "SOCIEDADE HIPICA DE ALAGOAS",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-10-14",
-   "fim": "2026-10-17",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3558"
-  },
-  {
    "id": 3491,
    "nome": "TAÇA FPH INICIANTES SASA HORSES 2026 - 6ª ETAPA",
    "modalidade": "SALTO PARA INICIANTES",
@@ -12933,17 +12548,6 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3491"
   },
   {
-   "id": 3560,
-   "nome": "CSN BRASÍLIA INDOOR",
-   "modalidade": "SALTO",
-   "local": "FEDERAÇÃO HIPICA DE BRASILIA",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-10-21",
-   "fim": "2026-10-24",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3560"
-  },
-  {
    "id": 3343,
    "nome": "CSN PORTO ALEGRE 4ª ETAPA - FINAL CIRCUITO INDOOR",
    "modalidade": "SALTO",
@@ -12953,17 +12557,6 @@
    "fim": "2026-10-25",
    "provas": [],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3343"
-  },
-  {
-   "id": 3386,
-   "nome": "CSN - NNE EQUUS CLUBE DO CAVALO",
-   "modalidade": "SALTO",
-   "local": "FEDERACAO HIPICA DA BAHIA",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-10-22",
-   "fim": "2026-10-25",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3386"
   },
   {
    "id": 3496,
@@ -13054,17 +12647,6 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3496"
   },
   {
-   "id": 3347,
-   "nome": "CSN SITIO CHUIN",
-   "modalidade": "SALTO",
-   "local": "FEDERACAO HIPICA DA BAHIA",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-10-28",
-   "fim": "2026-11-01",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3347"
-  },
-  {
    "id": 3367,
    "nome": "TEMPORADA ESTADUAL - HARAS MANOEL LEÃO",
    "modalidade": "SALTO",
@@ -13074,17 +12656,6 @@
    "fim": "2026-11-01",
    "provas": [],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3367"
-  },
-  {
-   "id": 3562,
-   "nome": "CSN BAHIA – CHUIN",
-   "modalidade": "SALTO",
-   "local": "FEDERACAO HIPICA DA BAHIA",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-10-28",
-   "fim": "2026-10-31",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3562"
   },
   {
    "id": 3492,
@@ -14184,17 +13755,6 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3503"
   },
   {
-   "id": 3349,
-   "nome": "CSI-W / CSN ANIVERSÁRIO SHB 10ª ETAPA FINAL CIRCUITO SENIOR TOP",
-   "modalidade": "SALTO",
-   "local": "FEDERACAO EQUESTRE DO ESTADO DO RIO DE JANEIRO",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-11-18",
-   "fim": "2026-11-22",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3349"
-  },
-  {
    "id": 3505,
    "nome": "2ª ETAPA - TEMPORADA OFICIAL TEAM NIJHOF HARAS COOPER 2026",
    "modalidade": "SALTO",
@@ -15044,17 +14604,6 @@
     }
    ],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3502"
-  },
-  {
-   "id": 3350,
-   "nome": "CSN BRASÍLIA INDOOR",
-   "modalidade": "SALTO",
-   "local": "FEDERAÇÃO HIPICA DE BRASILIA",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-11-26",
-   "fim": "2026-11-29",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3350"
   },
   {
    "id": 3368,
@@ -16269,28 +15818,6 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3352"
   },
   {
-   "id": 3565,
-   "nome": "III COPA LEÃO DO NORTE DE HIPISMO 7ª ETAPA CNNE",
-   "modalidade": "SALTO",
-   "local": "FEDERAÇÃO PAULISTA DE HIPISMO",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-12-03",
-   "fim": "2026-12-05",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3565"
-  },
-  {
-   "id": 3353,
-   "nome": "CSN COPA DO BRASIL",
-   "modalidade": "SALTO",
-   "local": "CONFEDERACAO BRASILEIRA DE HIPISMO",
-   "status": "Inscrições em Breve",
-   "inicio": "2026-12-09",
-   "fim": "2026-12-13",
-   "provas": [],
-   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3353"
-  },
-  {
    "id": 3506,
    "nome": "COPA DO BRASIL 2026",
    "modalidade": "SALTO",
@@ -16706,6 +16233,61 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3354"
   },
   {
+   "id": 3512,
+   "nome": "CSN TAÇA BAHIA RJ 1ª ETAPA CNNE",
+   "modalidade": "SALTO",
+   "local": "FEDERACAO HIPICA DA BAHIA",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-02-18",
+   "fim": "2027-02-21",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3512"
+  },
+  {
+   "id": 3513,
+   "nome": "CSN CAVALO DE RAÇA - SUMMER ONE",
+   "modalidade": "SALTO",
+   "local": "FEDERACAO HIPICA DE GOIAS",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-02-18",
+   "fim": "2027-02-21",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3513"
+  },
+  {
+   "id": 3514,
+   "nome": "CSN TORNEIO DE ABERTURA - 7ª ETAPA CIRCUITO DE CAVALOS NOVOS CBH",
+   "modalidade": "SALTO",
+   "local": "FEDERACAO PARANAENSE DE HIPISMO",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-02-18",
+   "fim": "2027-02-21",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3514"
+  },
+  {
+   "id": 3515,
+   "nome": "CSN COPA DE VERÃO SHBR",
+   "modalidade": "SALTO",
+   "local": "FEDERAÇÃO HIPICA DE BRASILIA",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-02-26",
+   "fim": "2027-02-28",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3515"
+  },
+  {
+   "id": 3516,
+   "nome": "CSN TORNEIO DE VERÃO - 8ª ETAPA CIRCUITO DE CAVALOS NOVOS CBH",
+   "modalidade": "SALTO",
+   "local": "CLUBE HIPICO DE SANTO AMARO",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-03-03",
+   "fim": "2027-03-07",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3516"
+  },
+  {
    "id": 3517,
    "nome": "CAMPEONATO PAULISTA DE SENIOR TOP 2027",
    "modalidade": "SALTO",
@@ -16715,6 +16297,28 @@
    "fim": "2027-03-14",
    "provas": [],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3517"
+  },
+  {
+   "id": 3518,
+   "nome": "CSN SUMMER TOUR - 1ª ETAPA SELETIVA DA JUVENTUDE - 9ª ETAPA CIRCUITO DE CAVALOS NOVOS CBH",
+   "modalidade": "SALTO",
+   "local": "FEDERACAO PARANAENSE DE HIPISMO",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-03-17",
+   "fim": "2027-03-21",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3518"
+  },
+  {
+   "id": 3519,
+   "nome": "CSN COPA CHA DE HIPISMO - 2ª ETAPA CNNE",
+   "modalidade": "SALTO",
+   "local": "FEDERAÇÃO HÍPICA DE SERGIPE",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-03-18",
+   "fim": "2027-03-21",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3519"
   },
   {
    "id": 3520,
@@ -16739,6 +16343,28 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3570"
   },
   {
+   "id": 3522,
+   "nome": "3º CSN IMPACTO/SRPR – EXPO LONDRINA",
+   "modalidade": "SALTO",
+   "local": "FEDERACAO PARANAENSE DE HIPISMO",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-04-14",
+   "fim": "2027-04-18",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3522"
+  },
+  {
+   "id": 3523,
+   "nome": "CSI-W CIDADE DE CURITIBA",
+   "modalidade": "SALTO",
+   "local": "FEDERACAO PARANAENSE DE HIPISMO",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-04-21",
+   "fim": "2027-04-25",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3523"
+  },
+  {
    "id": 3524,
    "nome": "CSN CIDADE DE CURITIBA 2027",
    "modalidade": "SALTO",
@@ -16748,6 +16374,17 @@
    "fim": "2027-04-25",
    "provas": [],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3524"
+  },
+  {
+   "id": 3525,
+   "nome": "COPA BRASÍLIA DE HIPISMO",
+   "modalidade": "SALTO",
+   "local": "FEDERAÇÃO HIPICA DE BRASILIA",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-04-22",
+   "fim": "2027-04-25",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3525"
   },
   {
    "id": 3571,
@@ -16772,6 +16409,28 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3577"
   },
   {
+   "id": 3526,
+   "nome": "XXX COPA PERNAMBUCO DE HIPISMO - 3ª ETAPA CNNE - 2ª ETAPA SELETIVA DA JUVENTUDE",
+   "modalidade": "SALTO",
+   "local": "FEDERACAO EQUESTRE DE PERNAMBUCO",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-04-23",
+   "fim": "2027-04-25",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3526"
+  },
+  {
+   "id": 3527,
+   "nome": "CSI2* CAMPINAS",
+   "modalidade": "SALTO",
+   "local": "SOCIEDADE HIPICA DE CAMPINAS",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-04-27",
+   "fim": "2027-05-02",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3527"
+  },
+  {
    "id": 3528,
    "nome": "CSN CAMPINAS 2027",
    "modalidade": "SALTO",
@@ -16781,6 +16440,28 @@
    "fim": "2027-05-02",
    "provas": [],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3528"
+  },
+  {
+   "id": 3529,
+   "nome": "CSN CASA CBH - 3ª ETAPA SELETIVA DA JUVENTUDE",
+   "modalidade": "SALTO",
+   "local": "CONFEDERACAO BRASILEIRA DE HIPISMO",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-05-07",
+   "fim": "2027-05-09",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3529"
+  },
+  {
+   "id": 3530,
+   "nome": "CAMPEONATO PAULISTA DA JUVENTUDE E CAMPEONATO PAULISTA DE SENIOR E SENIOR ESPECIAL",
+   "modalidade": "SALTO",
+   "local": "CLUBE HIPICO DE SANTO AMARO",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-05-07",
+   "fim": "2027-05-09",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3530"
   },
   {
    "id": 3531,
@@ -16816,6 +16497,28 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3572"
   },
   {
+   "id": 3533,
+   "nome": "CSN CONTAGEM",
+   "modalidade": "SALTO",
+   "local": "FEDERACAO HIPICA DE MINAS GERAIS",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-05-21",
+   "fim": "2027-05-23",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3533"
+  },
+  {
+   "id": 3534,
+   "nome": "CSN COPA JK DE HIPISMO",
+   "modalidade": "SALTO",
+   "local": "FEDERAÇÃO HIPICA DE BRASILIA",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-05-28",
+   "fim": "2027-05-30",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3534"
+  },
+  {
    "id": 3535,
    "nome": "CAMPEONATO PAULISTA DE AMADOR 2027",
    "modalidade": "SALTO",
@@ -16827,6 +16530,28 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3535"
   },
   {
+   "id": 3536,
+   "nome": "EQUESTRIAN FESTIVAL",
+   "modalidade": "SALTO",
+   "local": "FEDERAÇÃO PAULISTA DE HIPISMO",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-06-09",
+   "fim": "2027-06-13",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3536"
+  },
+  {
+   "id": 3537,
+   "nome": "CSIE PHBR – CANDANGÃO",
+   "modalidade": "SALTO",
+   "local": "FEDERAÇÃO HIPICA DE BRASILIA",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-06-10",
+   "fim": "2027-06-13",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3537"
+  },
+  {
    "id": 3573,
    "nome": "TAÇA FPH INICIANTES SASA HORSES 2027 - 4ª ETAPA CHTSJ",
    "modalidade": "SALTO INICIANTE",
@@ -16836,6 +16561,50 @@
    "fim": "2027-06-13",
    "provas": [],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3573"
+  },
+  {
+   "id": 3538,
+   "nome": "CSN 56ª COPA SÃO PAULO",
+   "modalidade": "SALTO",
+   "local": "SOCIEDADE HIPICA PAULISTA",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-06-16",
+   "fim": "2027-06-20",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3538"
+  },
+  {
+   "id": 3540,
+   "nome": "CAMPEONATO SUL-AMERICANO DE CAVALOS NOVOS",
+   "modalidade": "SALTO",
+   "local": "FEDERAÇÃO PAULISTA DE HIPISMO",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-07-14",
+   "fim": "2027-07-18",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3540"
+  },
+  {
+   "id": 3541,
+   "nome": "CAMPEONATO SUL-AMERICANO DE AMADOR",
+   "modalidade": "SALTO",
+   "local": "FEDERAÇÃO PAULISTA DE HIPISMO",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-07-14",
+   "fim": "2027-07-18",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3541"
+  },
+  {
+   "id": 3542,
+   "nome": "CSN JUNIA RABELLO",
+   "modalidade": "SALTO",
+   "local": "FEDERACAO HIPICA DE MINAS GERAIS",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-08-02",
+   "fim": "2027-08-05",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3542"
   },
   {
    "id": 3543,
@@ -16871,6 +16640,94 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3574"
   },
   {
+   "id": 3545,
+   "nome": "BCC CAPITAL SHOW",
+   "modalidade": "SALTO",
+   "local": "FEDERAÇÃO HIPICA DE BRASILIA",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-08-13",
+   "fim": "2027-08-15",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3545"
+  },
+  {
+   "id": 3546,
+   "nome": "CSI SHP INDOOR",
+   "modalidade": "SALTO",
+   "local": "SOCIEDADE HIPICA PAULISTA",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-08-16",
+   "fim": "2027-08-22",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3546"
+  },
+  {
+   "id": 3547,
+   "nome": "CSN 37º INDOOR",
+   "modalidade": "SALTO",
+   "local": "SOCIEDADE HIPICA PAULISTA",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-08-16",
+   "fim": "2027-08-22",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3547"
+  },
+  {
+   "id": 3383,
+   "nome": "CSI AMADORES",
+   "modalidade": "SALTO",
+   "local": "CONFEDERACAO BRASILEIRA DE HIPISMO",
+   "status": "Adiado",
+   "inicio": "2027-08-27",
+   "fim": "2027-08-30",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3383"
+  },
+  {
+   "id": 3548,
+   "nome": "CSI ANIVERSÁRIO CHSA",
+   "modalidade": "SALTO",
+   "local": "CLUBE HIPICO DE SANTO AMARO",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-09-01",
+   "fim": "2027-09-07",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3548"
+  },
+  {
+   "id": 3550,
+   "nome": "CSN 65º ANIVERSÁRIO DA SHBR",
+   "modalidade": "SALTO",
+   "local": "FEDERAÇÃO HIPICA DE BRASILIA",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-09-09",
+   "fim": "2027-09-12",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3550"
+  },
+  {
+   "id": 3551,
+   "nome": "CSN CIDADE DE FORTALEZA 5ª ETAPA CNNE",
+   "modalidade": "SALTO",
+   "local": "FEDERACAO EQUESTRE DO CEARA",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-09-09",
+   "fim": "2027-09-12",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3551"
+  },
+  {
+   "id": 3554,
+   "nome": "CSN COPA VILLAGE MALL",
+   "modalidade": "SALTO",
+   "local": "FEDERACAO EQUESTRE DO ESTADO DO RIO DE JANEIRO",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-09-16",
+   "fim": "2027-09-19",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3554"
+  },
+  {
    "id": 3552,
    "nome": "CAMPEONATO PAULISTA AMAZONAS INICIANTE - 2027",
    "modalidade": "SALTO",
@@ -16880,6 +16737,17 @@
    "fim": "2027-09-19",
    "provas": [],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3552"
+  },
+  {
+   "id": 3555,
+   "nome": "BRASÍLIA INTERNATIONAL HORSE SHOW – BIHS",
+   "modalidade": "SALTO",
+   "local": "FEDERAÇÃO HIPICA DE BRASILIA",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-09-20",
+   "fim": "2027-09-26",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3555"
   },
   {
    "id": 3553,
@@ -16893,6 +16761,39 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3553"
   },
   {
+   "id": 3340,
+   "nome": "CSN 65º ANIVERSÁRIO DA SHBR",
+   "modalidade": "SALTO",
+   "local": "FEDERAÇÃO HIPICA DE BRASILIA",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-09-25",
+   "fim": "2027-09-27",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3340"
+  },
+  {
+   "id": 3341,
+   "nome": "CSN MINAS GERAIS",
+   "modalidade": "SALTO",
+   "local": "FEDERACAO HIPICA DE MINAS GERAIS",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-09-25",
+   "fim": "2027-09-27",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3341"
+  },
+  {
+   "id": 3556,
+   "nome": "CSN CIDADE DE CAMPINAS",
+   "modalidade": "SALTO",
+   "local": "SOCIEDADE HIPICA DE CAMPINAS",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-09-28",
+   "fim": "2027-10-03",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3556"
+  },
+  {
    "id": 3557,
    "nome": "CSN AGROMEN 2027",
    "modalidade": "SALTO",
@@ -16904,6 +16805,28 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3557"
   },
   {
+   "id": 3558,
+   "nome": "COPA MACEIÓ DE HIPISMO CAMPEONATO NORTE-NORDESTE 6ª ETAPA CNNE",
+   "modalidade": "SALTO",
+   "local": "SOCIEDADE HIPICA DE ALAGOAS",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-10-14",
+   "fim": "2027-10-17",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3558"
+  },
+  {
+   "id": 3560,
+   "nome": "CSN BRASÍLIA INDOOR",
+   "modalidade": "SALTO",
+   "local": "FEDERAÇÃO HIPICA DE BRASILIA",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-10-21",
+   "fim": "2027-10-24",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3560"
+  },
+  {
    "id": 3559,
    "nome": "CAMPEONATO PAULISTA DE MASTER 2027",
    "modalidade": "SALTO",
@@ -16913,6 +16836,39 @@
    "fim": "2027-10-24",
    "provas": [],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3559"
+  },
+  {
+   "id": 3386,
+   "nome": "CSN - NNE EQUUS CLUBE DO CAVALO",
+   "modalidade": "SALTO",
+   "local": "FEDERACAO HIPICA DA BAHIA",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-10-22",
+   "fim": "2027-10-25",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3386"
+  },
+  {
+   "id": 3347,
+   "nome": "CSN SITIO CHUIN",
+   "modalidade": "SALTO",
+   "local": "FEDERACAO HIPICA DA BAHIA",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-10-28",
+   "fim": "2027-11-01",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3347"
+  },
+  {
+   "id": 3562,
+   "nome": "CSN BAHIA – CHUIN",
+   "modalidade": "SALTO",
+   "local": "FEDERACAO HIPICA DA BAHIA",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-10-28",
+   "fim": "2027-10-31",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3562"
   },
   {
    "id": 3561,
@@ -16959,6 +16915,39 @@
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3564"
   },
   {
+   "id": 3349,
+   "nome": "CSI-W / CSN ANIVERSÁRIO SHB 10ª ETAPA FINAL CIRCUITO SENIOR TOP",
+   "modalidade": "SALTO",
+   "local": "FEDERACAO EQUESTRE DO ESTADO DO RIO DE JANEIRO",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-11-18",
+   "fim": "2027-11-22",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3349"
+  },
+  {
+   "id": 3350,
+   "nome": "CSN BRASÍLIA INDOOR",
+   "modalidade": "SALTO",
+   "local": "FEDERAÇÃO HIPICA DE BRASILIA",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-11-26",
+   "fim": "2027-11-29",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3350"
+  },
+  {
+   "id": 3565,
+   "nome": "III COPA LEÃO DO NORTE DE HIPISMO 7ª ETAPA CNNE",
+   "modalidade": "SALTO",
+   "local": "FEDERAÇÃO PAULISTA DE HIPISMO",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-12-03",
+   "fim": "2027-12-05",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3565"
+  },
+  {
    "id": 3566,
    "nome": "CSN 12º TOP RIDERS 2027",
    "modalidade": "SALTO",
@@ -16968,6 +16957,17 @@
    "fim": "2027-12-05",
    "provas": [],
    "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3566"
+  },
+  {
+   "id": 3353,
+   "nome": "CSN COPA DO BRASIL",
+   "modalidade": "SALTO",
+   "local": "CONFEDERACAO BRASILEIRA DE HIPISMO",
+   "status": "Inscrições em Breve",
+   "inicio": "2027-12-09",
+   "fim": "2027-12-13",
+   "provas": [],
+   "url": "https://www.fph.com.br/calendario/ListaProvas.aspx?ID=3353"
   },
   {
    "id": 3567,
